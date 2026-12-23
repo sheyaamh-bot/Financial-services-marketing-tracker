@@ -11245,6 +11245,97 @@
    "first_seen": "2026-12-22T10:24:40.006950+00:00",
    "category": "Other coverage",
    "sentiment": 0
+  },
+  {
+   "brand": "Brenthurst",
+   "title": "Showcase your executives’ expertise on South Africa’s leading finance podcast",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDZDOWZybGQ0RTY1SndIeThIdXRNbzEzM0hhNTFXVkZUcS01aXo4TDdsVDN0SjRMRkN0ZjI3Wjh6ekxaNEU2U2lvcFJxOEdiaEY4ZHRtYjZfMGN1bHQ1eEIwbGMzX25SQndkRU9lRlBMdGFhV2ZFTDBLZER1VTZVSnRRejNBWWtKemVvb3JPX0dUWmhIbDdwNDFkU0pJN3FQd0ItNGdFUkkwU3IxdnZsdzJrdU5Ud1V1T2kyOE1ZWmw?oc=5",
+   "source": "Daily Investor",
+   "source_url": "https://dailyinvestor.com",
+   "published": "2026-12-23T07:26:34+00:00",
+   "segment": "Wealth",
+   "id": "daf65c5722353c93",
+   "first_seen": "2026-12-23T10:19:04.710870+00:00",
+   "category": "Thought leadership & commentary",
+   "sentiment": 1
+  },
+  {
+   "brand": "Discovery",
+   "title": "Sun, sea and skin cancer: the lasting dangers of summer sun exposure",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVU9YUnNiNlJGa05LUENmbFBZV2t1S2kwS0xxeTZHRlU2V1VFcldlejYtdlJzQlFxaVhFQXVtM2hYaVoxU3ZPTTNXcUozTUxNNjQyQmFtUVB5VUtJN2tycXByVHpRcjJQLWVaWXVwdl8tQVdCdERFOUNRdEt4VkJCSU14WnZ5UEJJb3NJaHptWjFqYmtOY09EcVIyY2tuaE9DWEdtSmRlbVpQZm4wSEs3aUJCanRpTjY0cE1jTUJIdjlEZw?oc=5",
+   "source": "TimesLIVE",
+   "source_url": "https://www.timeslive.co.za",
+   "published": "2026-12-22T10:27:04+00:00",
+   "segment": "Wealth",
+   "id": "c5df1bff5d69c179",
+   "first_seen": "2026-12-23T10:19:04.710870+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Investec",
+   "title": "FREE DIGI-MAG: SA stars light up Europe",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ja09fNnpZOU9TWGN1TlF4bWVDbFJDanRuM1JCa29YMWRsYk1OS3NpMzRXVmFzQjIwaWhSSl8tdDJTWkJIeS1RUzVUa0dhLVpBemJRbEZicVp2bG1QdTQ0R251NUUtNXdsckZIS3hqWnYzYjA?oc=5",
+   "source": "SA Rugby magazine",
+   "source_url": "https://www.sarugbymag.co.za",
+   "published": "2026-12-22T10:00:35+00:00",
+   "segment": "Wealth",
+   "id": "583a3cdc11495fa2",
+   "first_seen": "2026-12-23T10:19:04.710870+00:00",
+   "category": "Other coverage",
+   "sentiment": 1
+  },
+  {
+   "brand": "Investec",
+   "title": "Bond repayments: What South African homeowners can expect in 2027",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemVXa3hZNWFETTJ6NnVmM2F0ZzUxQmV6eG5FTjFDZi0zR3NnS2ozRHR4M29NZGtTNGN3dUgwM05Ia3MtOVRha19aY3lPVnRHRlVqVzlkSm1EU3l1Y21NM0JKcWwzYlM0RHZ0RTZDTExVMWtselpkYTRFeE0zZ0N0Z2ZRejRES1dmem9Bd01aRkk3M2dCRVFnREN4Sk1FNVU?oc=5",
+   "source": "Bona Magazine",
+   "source_url": "https://www.bona.co.za",
+   "published": "2026-12-20T16:27:27+00:00",
+   "segment": "Wealth",
+   "id": "bb458a300338e7b1",
+   "first_seen": "2026-12-23T10:19:04.710870+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Investec",
+   "title": "Watch: Helpful Saffa won’t be left hanging",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oeVNrX2JPblZuRWMzMS1kVnJ5RHBiR1NjeVM3cHVncUZDUDZDT21wNGNlbWY0RkZjU2R6dnhBMmp2NmFOWHlmWlJDQThiZTNKbmdaU2ZyenJSblpvTWhoVnlQeHF0bl8yZkwwZjVYdGtEY3VUUEE?oc=5",
+   "source": "SA Rugby magazine",
+   "source_url": "https://www.sarugbymag.co.za",
+   "published": "2026-12-21T09:56:10+00:00",
+   "segment": "Wealth",
+   "id": "68bb53c8cf50947d",
+   "first_seen": "2026-12-23T10:19:04.710870+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "PSG Wealth",
+   "title": "Cyberattacks expose weaknesses in South Africa's public and private sectors.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0pOTUlHQ1lSZHFlYk5lOHEwNS03XzFQRUFjYkdXZEZhMURvaElyYXd6N3U3TVNualdKNUpXRFpMWjN1WUpMRlM4OVRHUW54b2Y5SjRtU3BQaEtaOU9wbnYtWEI3OUpBUzFCNVUtN3hhUEtuWWFpbjFxdjZzeUcxVTFTVUdSbkdvU1FXRFNqODJqMklrVWlER01QMnNBaVduUHdab1g2Mm1YVHZVNTZkOHpSQmo1X2s?oc=5",
+   "source": "The Mercury.co.za",
+   "source_url": "https://themercury.co.za",
+   "published": "2026-12-22T06:02:34+00:00",
+   "segment": "Wealth",
+   "id": "78b2c7c609f5a5f3",
+   "first_seen": "2026-12-23T10:19:04.710870+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Sanlam",
+   "title": "South Africa’s biggest insurer is building an Indian powerhouse",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR3VrUTE1OUxYMlN4UXpXamNaYjhvTEIwWVZxVnFfVVh2dW5Xd0tyU1RzbGlXZFFoOW9KdlJ3ZUlob01udGt2Z2JCTVZhbXpxZnFNUTZKalM2T1ZGLUdncFlUQkw0bGNwSlk1bHdnWGt0T3JRNEdjZE43dHJRaGh5SVFCTnF4SWs4N1dGUzBrN3NlUS05T1hBUmh4Y3VDUl8tODZqTXhlM2Y?oc=5",
+   "source": "Daily Investor",
+   "source_url": "https://dailyinvestor.com",
+   "published": "2026-12-22T12:30:00+00:00",
+   "segment": "Wealth",
+   "id": "7be6a92859a1b09f",
+   "first_seen": "2026-12-23T10:19:04.710870+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
   }
  ],
  "topic_items": [
@@ -12165,15 +12256,6 @@
    "published": "2026-11-18T10:07:18+00:00",
    "topic": "Financial advice",
    "id": "7d13734df3aeeaab"
-  },
-  {
-   "title": "5 Benefits Of Car Insurance | Vehicle Insurance",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZOEdrcmF0UXJCSWlIczU5bWdXaUdHVDl2cjRtZkRieXR1YWU5N1JSTEZ0UTNRS0JxcDlXcVozeDRLZW55enpwZ2pObFFyQUFSQnNKX2tEcW9Yd2czV2RBQ0ZEZ0lfS1lubURUWURTYlVRLWMx?oc=5",
-   "source": "Direct Axis",
-   "source_url": "https://www.directaxis.co.za",
-   "published": "2026-06-26T09:21:04+00:00",
-   "topic": "Car insurance",
-   "id": "712a8976849a88e3"
   },
   {
    "title": "OUTsurance raises car insurance quote offer to R2500",
@@ -16737,6 +16819,159 @@
    "published": "2026-12-22T07:47:13+00:00",
    "topic": "Cyber insurance",
    "id": "4331c837f1065a0f"
+  },
+  {
+   "title": "How excess retirement fund contributions can reduce tax in retirement",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRGpEQThNcDlRWDFnTFJNeWpKMVRIZlV1TlVsR2NlYVdmaG1OLThkZGhiVWNIOEhzT01iTUZPTklQSGVzQzB1ZzVGZENablQ1Vy15OHVlTUFOUk1PcllVWm02ZTJvR0Z4U3F0eUVrd09XNDVkMjdLODdiQ0VSYUFkbnN1WmFJOVA5aVpNb1lsRFlMbk1KdDdkSXZDclNZc1diNHJ0dm90M0dEcnZKWUVnck9ianVEMFJRMnJWVXVB?oc=5",
+   "source": "Moneyweb",
+   "source_url": "https://www.moneyweb.co.za",
+   "published": "2026-12-23T02:00:49+00:00",
+   "topic": "Retirement",
+   "id": "77153f9faac914d3"
+  },
+  {
+   "title": "St James residents step up opposition to proposed coastal retirement development",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0Rwd0NKaXlaU2xiVWpnZ2tSeERjOVZoMXE4RTRzcW96NmVySTZnTTdwLVpqWU5OWHpMUUZZLTVOSm9QYlkwSVZUQlY1OC1rWnhEYUNZbXNYcmZCVW91bk45eWhfaHdqOG9TQUhLeXFZNTR0emIyejhleGtaNEw1TEdHeFRDVmFOeGdudUJGRG84WVkxQ2dSQTluVTVHeUppQWRrVDk4WDhKM2RyVHRRTzM4aw?oc=5",
+   "source": "EWN",
+   "source_url": "https://www.ewn.co.za",
+   "published": "2026-12-20T09:54:12+00:00",
+   "topic": "Retirement",
+   "id": "aff7ed1ce2da4b4d"
+  },
+  {
+   "title": "Reader Home | Light meets privacy in this art lover’s retirement retreat",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcW5PNXgxdzJlTUtNeXpCdFJ1MEpyb2ZNLUpEekgwTmZOMC1HeUNJTHk3QWh5LWY0ZmxTT3ROMVpSNGU2dEJWYThYM0oxMmgzVFloSTZoWWlqNVc1NkNkZmNQMHMtNlZhYUlwc1EyaFluWVZIQjNaWHMzQ3NKT24tcHlLRjBCOHQyZVRjaTBaRWN6VkUxRWNLVWxtbUxqRmRMU2tBZ0lCbHhySkV3RVYyTE53U0JDbmVpWFU1SjR6MzQxOW05ekZFbzJ3?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2026-12-23T07:16:00+00:00",
+   "topic": "Retirement",
+   "id": "2339b2d6d35dfffb"
+  },
+  {
+   "title": "South African pensioners demand tax-free pensions, challenging government and SARS",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdk1iVmlzZ0ZJLUVHckg4ZHNpNXpuanlIUEdFcmRYQ3Z6aGViUHZQRzFIOXFrMGZCVWthazdBYmVXNDFrN0YxVkdmTGJNSmhnSU5LNG1TR1pONkU3cUdaVm9nUmg3MHNONmYzVUktWWZZdVlsN0syR29SSVJVWlA0UDFJQlViLWlzTG9rcHpobm9GWGl4TDIwemFUbkZFNTljV0JQVmhQalFDS2NiNWI3eXdGeEdBejFtX3diSDJ5RnRid2s?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-23T04:11:29+00:00",
+   "topic": "Retirement",
+   "id": "7b0cb477e0f1a499"
+  },
+  {
+   "title": "Two years on the two-pot retirement system could be transforming your retirement",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3NnbHBnQWo3MWRQd0dyS1ZBaVlTWlljajdsUjJHT0paN2F1TFZ6NmJpTUtTQUIxZ2tHbGMydzR5NTQwUVRmYW9tNERNLTgwZkx4T050Rm1JRWlVVG03bUdzdDhXNjdIczg0WVRZcUZlUlJGcENXdkFSQ3RJeElTUXVxTnFkNmtpRUVndXZZX19BbG5IV19LRzBNQVIyeE4xSjFxRXRKdUM4XzRuTm5nMW01U3FVeE9YMzV3QW5fUQ?oc=5",
+   "source": "Smart About Money",
+   "source_url": "https://smartaboutmoney.co.za",
+   "published": "2026-12-10T13:30:51+00:00",
+   "topic": "Two-pot retirement",
+   "id": "67284270902a00b5"
+  },
+  {
+   "title": "Beware the hidden fire risk in your bin",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFVTThaRHF3d1dmU1hRU0RSd0J2eTA5SFpQNGxZVmw1OGRmc2JXLTRQMjZwdXVoRWpMcE5TeGd1c2VJV3Q4R1lPbjhoVm1WMG52X3JRbkVwQ2U3emhHNjRURmZ6VUhQTW0wMVAzU29Ia0xHZlhORlVHWWhjbjFheFRwaWxGeThiVnZ4d0ZPWENTWWxid2pfTzh5M1Ita1pfZ0tDamRTVDhJU0h0amEtcTBEdldOUjA?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2026-12-23T05:08:58+00:00",
+   "topic": "Fire risk",
+   "id": "1ff7b7d354433aeb"
+  },
+  {
+   "title": "Fire Protection FAQs",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04MGhIb1R0YWl2WUx1X0VjNFE1QUlEMGhWMmxUNzZOajF0eE1wTFlRV2NDUDdJanFuM2VoVzZ2QXJVUFhSbXRyZA?oc=5",
+   "source": "Fire Brand Group",
+   "source_url": "https://www.firebrandsa.co.za",
+   "published": "2026-12-22T08:07:35+00:00",
+   "topic": "Fire risk",
+   "id": "7efc51b4b7507bd5"
+  },
+  {
+   "title": "The Payout Gap: Does Comprehensive Car Insurance Pay Out the Retail Value or Market Value?",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04cHZXLWpZRGpBSVVqUDR0SGU3Q283MW9CdWJUTUlQOF9LYWdrV2s3dGxWSEdIVHlCRmRzQ0JTWUg1OGdySEQ5ME1wRFlSMmpEaEE3Q3BjRXZYN2FpaS1PTUt3?oc=5",
+   "source": "autogen.co.za",
+   "source_url": "https://www.autogen.co.za",
+   "published": "2026-09-18T07:00:00+00:00",
+   "topic": "Car insurance",
+   "id": "6de1fb7c73386bef"
+  },
+  {
+   "title": "Car Insurance Quotes Durban | Weelee",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tWjNuMGNUdnNrdUJCYmxCS2pDVDcxcHlCdGRzaTFqRUVPZmtteVJiRmdYcmdJMEJKUWNZY1Z4a1JtVlpRTzR3R3BUbUV5c0lkSDZVU1JSeWM1LVE?oc=5",
+   "source": "HJ Bosch & Sons",
+   "source_url": "https://hjbosch-sons.co.za",
+   "published": "2026-10-10T09:42:51+00:00",
+   "topic": "Car insurance",
+   "id": "1f7059ce9a833e2a"
+  },
+  {
+   "title": "MEC says repairing storm damaged schools in Mpumalanga a priority",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkFhclBHSXNFMm9HelNVeDhNdk4zZk5ZRVlhWml5MTRZMUZoc1lIR1VIRXFTN3BMVmNNMUE2M0RSLTFCX1lKeUdHaTJGam9lck04dDJEc0RHMDFiNnNmQWNGY2pfRkJfbWdsdGNUWlRXYkRGdlVHSWRJVGpLS1pIeXdfT3ViYlBlY21CSW1ZTHcyb3NzRmo3WTJPZGpWTkNoNFE?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-22T12:02:18+00:00",
+   "topic": "Climate and flood risk",
+   "id": "fab0af3fb9123d1b"
+  },
+  {
+   "title": "Still recovering, now bracing again: eThekwini on high alert as fresh storms loom",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNei1VQWpyand4TFhPSWhpWklwUlF1U1E2R1NOZmJYd3RZMDNWeGRjNkZmRTJLbWVnMXNFd1J2ODVSUFlubnd6Vk40ZVNiTXpNUm5FdzhhWlU2cUMxaWR2OU1KdTJReWFZYVpEM2kzQXlPcFFsUXlQd2xGNFdiZ2g4aTRyODZKVi15RUhZRlJhNXYyQTBXOGJWNXpuTlNzZ1RtOXdsYU5PUUdudlFfUjB4SU55RTRQLTdwZFVlTkJ6WQ?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-23T08:14:44+00:00",
+   "topic": "Climate and flood risk",
+   "id": "4e51172dae50a953"
+  },
+  {
+   "title": "Birthday dreams turn to heartbreak for 10-year-old killed in KZN storms",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWhMZDZtOVE1Z3NBdzVBb0tMQWE2dTRyQjFuVHFKU2UyTzNhQS1XNmNNVUxOOGo1VkdZVEdSUXpGUVA2VmZoeGY5TTVDc1ZHZmNRbzQ0Y0FwLVdDOWpVU2FIYTYxanBMazdKb3ExWlNQWEREUDhFRk9ac0xYRDUwcXdXQ0dLWG1Da1NscjE0dkd0NGVneWJJS3Zfb0FDeVRva2JWMlZaRUp3NmdpdVl1VHNwakM?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-22T13:00:00+00:00",
+   "topic": "Climate and flood risk",
+   "id": "e9eea5cb5f5b19eb"
+  },
+  {
+   "title": "Two women killed by lightning in Vryheid as KZN storm death toll rises to seven",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0J2RFBia1pMcnJTaW13b1BwMldWZ2FtZEsxakxSQjIwWGlNWl9KeTkzYXJEVEtFLVdEMUs2Q3EtMjhqenNyOVpZSjRMN2pXRHJDVU5fYVp5QW00T0ljSFRFZW9aSDdxNk1FaXpJVVBKejF2OU5ub29KRXE3dDdqYUEzeFhOUEx0cVZUTl9pMXlzTnRoNmNUdjNOUnZXNHNRaGVkNGNMU1BCQWNEZ1ZJY2xBMWhpTWt1XzFMMlhVSHN1Zw?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-23T08:32:15+00:00",
+   "topic": "Climate and flood risk",
+   "id": "5c0503c58599de0f"
+  },
+  {
+   "title": "‘I promised her a birthday cake’: Father mourns daughter killed in KZN storms",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc1RDdUZWaldscWJPUHJ1dWhCZENyRTB3bEMwdmRvVmI1TmlPMkR4UXI5V0o4Y3lVaExwYWhfdWRTeUhMbWNteXlVVVYyd1VnVkpiRDhQMGRxRDI1MTl1ZEFXSndhZ3RCTzd6Y0hZT3ZwbmpDYUYtVDRlZ2VaQlB5dWFtSnRBTTdsWGNQZjF5ZFVXcV9YbTZkaThUZTc3NlFaOTdyQ0pnSW9UZkg2dUlTUXBWWGNqelFEX2FF?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-22T12:00:00+00:00",
+   "topic": "Climate and flood risk",
+   "id": "4697a78c14768e4c"
+  },
+  {
+   "title": "KNP announces festive season readiness after devastating floods - Lowvelder",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQWNfUWlub19hRkZHUXhENzdMRC1SN0FscElKNjMxclBiWFVOQi0zeWx1X1Vjb3JFYkpOcGp2VFJFaDlhRVNrSGJuT3JwM2NSdW5XV3EwbEZYWUkwcGgwaXZzWWFPeG9aWjk0V2tzVnNWQ3hQVUlFSFU5Z2JpRVVfU2pzNHE2dW55ZWZhZlQ5QmxBRklqQmFKQThNalIzRzhzcHc1MFNya1lqRXBsNS1pbTZDdlRqZkJwUTJNOVFncjVvYzdLaEk4a0llWGZNQmtMOXhJ?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2026-12-16T12:22:27+00:00",
+   "topic": "Climate and flood risk",
+   "id": "5e04c14c21d1496a"
+  },
+  {
+   "title": "Lost revenue at Australia’s Woolworths to soar past A$1bn after hack",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcFYtZXlsanVNWmJUZWtLVkRiQW9PTHpNZnNyLUNlR21reVRqN05DNm1ldzJTWm4wM203Q01jTF9XZGtpeWQ4eVVvUDhWdk1nc2NmSUgwMzFNZjNwNW5DcVAyWThBT1BoMkEzZk1TUGJqVTNkYkJCUGJERE9aa2dERklOSklTazhqN1BOYU5sY2RsbmhsUTk0Rjg3V1ZIVGt0?oc=5",
+   "source": "Moneyweb",
+   "source_url": "https://www.moneyweb.co.za",
+   "published": "2026-12-22T07:45:59+00:00",
+   "topic": "Cyber insurance",
+   "id": "5322677494ddafba"
+  },
+  {
+   "title": "Estimated R12bn of sales lost by Australian Woolworths due to hack",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmhwR3JLY3dRdXd2VXZmcVItTzBscGVvalFJOGIwTlNUMTZhZ0xIRXpvU0V1UFNyWmlpY1p3NElydW12LVBEQkJWd2toelBXUXl0MjgwOUNPTmlRcnducjhpTXVsblRQaFpqMllYVFZyUnlwTlZMa0hxVFVqUlBPbGgtVDhKMDRldEMwQjdEYnRuWHE2WWhVdC14blRfMW5hQURhNGV1V2lIclFfWUhMZlowOA?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2026-12-22T11:48:01+00:00",
+   "topic": "Cyber insurance",
+   "id": "01ec92711b9c46d2"
   }
  ]
 }
