@@ -11466,6 +11466,84 @@
    "first_seen": "2026-12-24T10:34:59.601482+00:00",
    "category": "Other coverage",
    "sentiment": 1
+  },
+  {
+   "brand": "Investec",
+   "title": "‘Sacha in that 15 jersey is a monster’",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yZUkzNENCMFJhb05aY1Q3S21qbkZHZ1VXQzdJQ19rNVB4Tm1zQXQxTGxCTDYwX1lTamxDQ1pEY3pJU19IMHhoTFJvWE11QmFVYk1lcG5IYjVDOHRDNDZua25Bdw?oc=5",
+   "source": "SA Rugby magazine",
+   "source_url": "https://www.sarugbymag.co.za",
+   "published": "2026-12-22T11:06:21+00:00",
+   "segment": "Wealth",
+   "id": "72c82bf77e5f30b8",
+   "first_seen": "2026-12-25T10:43:57.076862+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Old Mutual",
+   "title": "Mr Price, Curro and Old Mutual customers a risk of fraud after data breaches",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX25DXzNURm1aXzl0cFkwVUlPSUdLcnFFOGZGYkxzWUV4Y0V5ZGRtdDVTLUNYQmxsLTc1MUg1N2p3eTdnOEdGdFFURnNmYS1pX3dnY3luUFZKU0R6MmszX0E3YXJVVjZVLXpPZXFqYXV0UG96QWswT0UtUzY3TmE5cU1lOFp0eU9uOUd1cjJlZ3RrTTdEN0J5QzR3bTFxRTI2Qmpwb2FMUFJNVk9vZ2tTYkM5eDJ0OVV5LWM4Nw?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-25T05:44:53+00:00",
+   "segment": "Wealth",
+   "id": "75d309df0129447a",
+   "first_seen": "2026-12-25T10:43:57.076862+00:00",
+   "category": "Reputation & regulatory",
+   "sentiment": -1
+  },
+  {
+   "brand": "Old Mutual",
+   "title": "Red light flashing for data as SA breaches top 3 000 in 2026",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm0zMnZyd0tsc1JwNGhDRDlpVzZXdkpjZHdTNHBSbGZRbXcyTHVmTjItMXpaTEZxc21yMWFma21CczJabUNianFsMURWeU0xYW0tZzIyWmp2V1BtbXFCd0pRUWY2WWdDWnFDeDBYOGRnUU1iQTBaR25uUDRLSF9DcHh2ZG5ib0JjdzN0aEZIZGlCTHI4VWw3NkY3RQ?oc=5",
+   "source": "Algoa FM",
+   "source_url": "https://www.algoafm.co.za",
+   "published": "2026-12-23T04:47:00+00:00",
+   "segment": "Wealth",
+   "id": "58e7ca667f5c12b7",
+   "first_seen": "2026-12-25T10:43:57.076862+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "PSG Wealth",
+   "title": "The billionaire family taking over asset management in South Africa with a R594.1 billion giant",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVmxlVXd2TjI5UWtEMDdDeFhmSGktbmxxdjBIOFFjMVJlSkFJbDBMaldLQkluMDNXcXFlZDZQTW9Vc1VjbmMyX3ozRVliYmNtU0JjbjRPdFdsZzhfYjYwbXYxV2xyZmhFY2JGUHNHd0duNFBUdnA0S25RYTBwQlJEaVBWOFBCLUFZY0pfOHhmQXREUHhpZkxKeDdISUkycmdDTE00bVJDd045VlZUN21QbzVKWEtlZDljVjFxbllqUG1xQndnVXN4djV1QTA0dFZmVkFDRmZn?oc=5",
+   "source": "Daily Investor",
+   "source_url": "https://dailyinvestor.com",
+   "published": "2026-12-24T15:30:00+00:00",
+   "segment": "Wealth",
+   "id": "9d2a5d6152bd7ee0",
+   "first_seen": "2026-12-25T10:43:57.076862+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Discovery Insure",
+   "title": "Fuel price misery 2026: How driving costs reshaped SA spending habits",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObERmNmF5aHhJbFoxLTFoSGFmQlNXbHVGT1JvWGl6aWhJRm9LTWZfc0tNMjNLODRRZkNINXByUlJlbThIc0d1YVlvRFFhOVBJUzljRFdMVDNlVGNnMldZMFVDd1JibDFLdTNuZnN3bzNxRDVPbVlUaGRueDIwZ0hCdzlKeUk0WURGa2hjV19XVnh6SGJFV0RXVDA3R1lzdG5uMVBDbDg0bnkzSmNSNVE?oc=5",
+   "source": "Johannesburg Sunday World",
+   "source_url": "https://sundayworld.co.za",
+   "published": "2026-12-25T08:00:24+00:00",
+   "segment": "Insure",
+   "id": "5bfc1854e4d912a3",
+   "first_seen": "2026-12-25T10:43:57.076862+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Santam",
+   "title": "Richards Bay Minerals ends dividend standoff with R130m payout to communities",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSjJySXRKZjVadVBrZ0staTExaWhSVDRhSUxjOG1BVlJjR2NSak1hamVZMDFqMVRQbGZfRG5EZlNaa25BV2JoM201ZFhhNDVrYTFBOFdfZXZqbWJ5d1lRaVctU2xVNTRlLVFpbzV1VFNSYzQxdWNjYUNpNWpTSHpWWEFKOWVqaWJvX0lNSkZhNWFpX3ZTZzJoYWNuUjlvZTRIQkRBbG5RRWRLZmFFZldpWklOczRVV3BhbV9PazFsaGxuR240b1otSw?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2026-12-22T12:07:46+00:00",
+   "segment": "Insure",
+   "id": "ae3d2c6304fe1bef",
+   "first_seen": "2026-12-25T10:43:57.076862+00:00",
+   "category": "Results & financials",
+   "sentiment": 0
   }
  ],
  "topic_items": [
@@ -12692,15 +12770,6 @@
    "published": "2026-11-03T20:17:01+00:00",
    "topic": "Cyber insurance",
    "id": "9dc87c39726dc4de"
-  },
-  {
-   "title": "Cyber Risk Calculator",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1URmZjLXJTaUs0bEw1U3d5eS1vUnYzSDJJazQyT043MmZtS21mTEptNkxRZ01sNUUzSmFGMmtBUDVZUml4T0JvSVZaWkFLdTA0X2pROQ?oc=5",
-   "source": "SCG South Africa",
-   "source_url": "https://scgsa.co.za",
-   "published": "2026-06-28T00:40:56+00:00",
-   "topic": "Cyber insurance",
-   "id": "b43d5d16b04d5448"
   },
   {
    "title": "Cyber Risk Assessment Services",
@@ -17219,6 +17288,186 @@
    "published": "2026-12-24T09:56:39+00:00",
    "topic": "Cyber insurance",
    "id": "9a0880c135409be2"
+  },
+  {
+   "title": "Are South African pensioners really being taxed twice?",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWGprdDR4NktpRkVrTmVFWEIyV2x3N0diR2syYnNyMnZ4LVRjYXdvd3hpSTh2MlVFREY0Z1JvbENNNlhaVHpqVFMwQU16ZW95N1NlZFFTR0Q3aVRDR3pfU2RITHZOS1Z3WUZlZm40UkpoaUR1Y2hfRGVxTkRuTk9rY2dhRTlwZTFzNzNMeDB3eGphdFRGVUxJ?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-24T12:15:19+00:00",
+   "topic": "Retirement",
+   "id": "2393c5a2eb3a2863"
+  },
+  {
+   "title": "What is the two-pot system for retirement?",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY1hkaHJicUtuWEZQOTM2RHNNdnhZeGpUanlnTUt3LVhnS2FDc196SU45VnJublk4TXpYSV9Za0d5dExueVlwVEJFeUN5VGk1My1PM0Z6enk1VmVpc21aWTIzYlBoQ2I2TmhSek5WUnFDcnN2SzZpR3NkREdZaDR5WWF3?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-23T19:33:56+00:00",
+   "topic": "Two-pot retirement",
+   "id": "610499f0d2f48a13"
+  },
+  {
+   "title": "Estate Debt: How It Is Handled in a Deceased Estate",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yOWo0bUxXSlpRNnFRODhFdjhSSm9oWUIwTlBMQkZrUGdBWHo3bkJHZFFaZGV4T05xUmxXV3RydTg0NDM5SW5NSGllZ1ZGSGFNLTc2RUtRRXQ5WW54bFl5SF9VLWVlcVpBV3dvNmlqbG53YjlmRXUw?oc=5",
+   "source": "Goldman Schultz Attorneys",
+   "source_url": "https://gslaw.co.za",
+   "published": "2026-10-21T07:00:00+00:00",
+   "topic": "Estate planning",
+   "id": "9110fd89b1242594"
+  },
+  {
+   "title": "Christmas despair for 1,000 people left homeless after Langa fire",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZklHSl80Rjg5R3B5RVd6Z1Y2N00wQXk1TEUxRUF0Smc3amxkZTluakxoQzU1a21GdGd5d2FsREUtclZVZE9BdGdPc2lCUHVLUHlMMi1PRERaQUZtZkRZcHJUbGhzN2c0RkZ5T0F0ZDV6dUxiNU5zZUtOVFh4S0pFTTZiNFJ5T1BwTkd5VTBYSTFQZFZxOWtIdGMtUW9oMVlWdldFcEc2bFQySE0xRUlpck00TUdvR21jZFFWVzJsTQ?oc=5",
+   "source": "TimesLIVE",
+   "source_url": "https://www.timeslive.co.za",
+   "published": "2026-12-24T12:16:56+00:00",
+   "topic": "Fire risk",
+   "id": "147e8520124d841b"
+  },
+  {
+   "title": "Five family members killed in Ntuzuma shack fire near Durban",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0xWc1R4ZFlWeWtaN3BnVGwxUXNnRU80Ul9lSm1XcGgxY3A0SUs2Qzh1MktpQ1hfb0xqN3dDNVNjRUR6ZUVYRkYwMDJ1VlROdkdqVVBRSlMtbTJjMFk0a0t3aDhJSHRhWnB2bGI4NXlFdFlyM19veEJkaERjZmk0NW93Njg1YWNpYmJzY3B0LTBXcV9pdXd6RW1KOA?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-25T07:08:13+00:00",
+   "topic": "Fire risk",
+   "id": "9bb343a5cb8c2840"
+  },
+  {
+   "title": "Durban fire claims lives of 4 children and elderly woman - LNN - Network News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY19LUUFkd2hjT25FZk55NjEtUGUxRFNaVDM0QjBaM0tIeURjcWRZd1dfMFRkWmVrOUhPVE1xZFRwbFd5eEp3WW1pZ0Fia1RzdlhhMU12MldVdmJiYkxCaGM5Z0Y0UXRTSjVqbnd2S19HQkZBSWd2RTBRSFhMNUR3aExST2J0S29vRy1KVm82NTAwMUZ6T2VFanFlbTdmVHpNb1VjdTIwVTNma0ZR?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2026-12-25T10:37:40+00:00",
+   "topic": "Fire risk",
+   "id": "cd04972c1773b4ce"
+  },
+  {
+   "title": "City warns of extreme heat and increased fire risk on Christmas Day",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3RCenFIbWVLbVdsNU9VSi1VMjY4MFpMQlp0QVNHU3pSTldzRmQ1dnlyMVJYNmVWYWstSExWWGdSTWVoaDBoeFozWmk0ZUpLR2JHOTVUaHEwdWVSelctNzJ4QS1HQklGVUxFMzdPN3YtYkFzcUZFbUtrSmhOYVJ4d1NLMjcxbXdZQWlIRElFcldOREx0QWFlQmJ5U2tmT2lmdzBRRDBQZXB6WVJibEpTSg?oc=5",
+   "source": "https://northernnews.co.za/",
+   "source_url": "https://northernnews.co.za",
+   "published": "2026-12-24T06:30:00+00:00",
+   "topic": "Fire risk",
+   "id": "f18fa084717d0adf"
+  },
+  {
+   "title": "Fire Risk Assessment and Emergency Preparedness Course Outline",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU29ld2syNmM5QWd0dUhnS2cxaER6S3hKeWNyYmZWNlhmMlBvb01xblozcndwNl9MaHkwSzg3enpBZ29DRWVZQmdMQmxPRmdabmtOZUVuUXliVDJrNTdaQnNvcVlGRVNCN3htLXBpbG9JcnFmbE1Gb2drbEpMWERIVWFfNU00WEhmR283d3F4YlJsM1VQOGJfR05paw?oc=5",
+   "source": "ltcconsultant.co.za",
+   "source_url": "https://ltcconsultant.co.za",
+   "published": "2026-12-24T13:43:53+00:00",
+   "topic": "Fire risk",
+   "id": "ea04774bf71ce531"
+  },
+  {
+   "title": "Comprehensive Business Insurance – Get A Quote",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zRkN1WkY0YlpodEc0WDZrMlB4XzB3RlZJRF8ybndYNURXc3VKaFFleE9jemt0YWxLRnRPVmM3bDc3UGxjWVVvM29COGNFQzVzOTA4TzFaYzVhX0pJdkptNUdjQ0RKdUZPZVVmU3Jtcw?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-23T18:45:32+00:00",
+   "topic": "Commercial insurance",
+   "id": "de77411a23541185"
+  },
+  {
+   "title": "Comprehensive Business Insurance Tailored for Every Industry",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BMk1NRGJELTlaTkszMlo5RlF3YUpmZzBNU3Q0VG91a2dyaTFKZmpQUTZCb1pjbGNmNlJTMDhrOGlFcXZOSjkxam44clY1ZVZnU2lISFp1dHB2cHJKcHh3?oc=5",
+   "source": "RSAM Insurance Brokers",
+   "source_url": "https://rsam.co.za",
+   "published": "2026-10-27T17:13:33+00:00",
+   "topic": "Commercial insurance",
+   "id": "527eb9f45bcb42ad"
+  },
+  {
+   "title": "Business Insurance",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85WHB1V0gwN2ZkdU9BX3c4UDZIVUZfeVBSQjNlWkVVYThSdTdmdHhXQ2NqXy1DVFNEOUlLakF1SlJ4YnlkWFN3dThNdlA2QQ?oc=5",
+   "source": "Ample Insurance Brokers",
+   "source_url": "https://ampleinsurance.co.za",
+   "published": "2026-08-02T09:29:40+00:00",
+   "topic": "Commercial insurance",
+   "id": "5d27554133b21041"
+  },
+  {
+   "title": "Car & Household Insurance in South Africa",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RSTlKZEZHNUxuV3hlaXdlM2VZZU1OOUNfaTZjT0pMRUh3aFVLNE9HMU5Cd3NhMkNVNzRhQUZORDh1ZFFXX0Y0eXRBVEEyUVhpWm9wV2RGXzZCSEY5MFdJ?oc=5",
+   "source": "Oneplan Insurance",
+   "source_url": "https://oneplan.co.za",
+   "published": "2026-12-08T21:29:11+00:00",
+   "topic": "Home insurance",
+   "id": "fcf50fab09466de4"
+  },
+  {
+   "title": "Kruger National Park hit by storm damage as restaurant roof ripped apart",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1A0bFluLVRmbWZVVEZMTmhHamM0bVlJNU9ZTEZ4OHpXbzE5TGlYS05nSXhLVGQxc2xVbXBrV2o5b0ZRQTc3MG9NTm1LbDJWb3pteVA1QklVUE5Sa2lSRkF3RkRFeDFVb3pOYTdnYU1SLXphQ3VENVNzMGNmdXY5bkJVZlE1MVNNb2FfNEg1UUw1RkxJSDh3NzA2UHpaZGI3VEl1NFhfVkh2eDRzZFN0LVlzSzFSXzE2dkxKRQ?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-24T12:32:40+00:00",
+   "topic": "Climate and flood risk",
+   "id": "b405e3e5c5b2bf61"
+  },
+  {
+   "title": "Kruger National Park hit by storm, leaving some areas without electricity",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWm9OWFJDYnIwSWpxaGZVY0hSV1hBQmFWTFVZMmExQkllSS1YTGFQczNRVlljOTNPLUJtNE5WZUlNcFVfbGZCck5kUVQ4eG1ub0FkakpfYk5CNlMydnVyME9lNjR2Y3NfdzEybjg3Ymo1SF92TWlVNmRHRUJWV3Bma094OWEyQXNRQWc3cWxhWHRBZWV0akVBT3dRMGdzQXdOWUdZNnFaRThFRTRNcFpVOGwzSkFoOUJMZ09lQWhqdmtncFFOd2xsaDBR?oc=5",
+   "source": "TimesLIVE",
+   "source_url": "https://www.timeslive.co.za",
+   "published": "2026-12-24T14:30:00+00:00",
+   "topic": "Climate and flood risk",
+   "id": "d384c1c4b474571f"
+  },
+  {
+   "title": "Storm wrecks parts of the Kruger National Park",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80bUU3WlkwM3VwVzdzSFR0SmxiYldIQ0w3WUZYS2NwQk8wUlRUOTNVa1ZyRlVHWnNTc0Yxam96a0dqS1ZUYUkydHN0amZHRkJXUFE2UEdZTnBNMldEWnJKdzJPYnJqT05CUHZWTElWSENPZzg?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2026-12-24T13:07:23+00:00",
+   "topic": "Climate and flood risk",
+   "id": "240bac0ac7e24c81"
+  },
+  {
+   "title": "Substandard building material to be investigated after Mpumalanga storm devastation",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHdyWWNpMlhDcEdXdFNZN0daUy1iNzZyVjk2enVaQkh5QWR3QUlTbzgzbXFkck1tTnotTFF6cm1hS3BYQldVNWpXOG9KLUE5Sk10cEdlSDBmWUNKRWJQeHJjMDZhTEpMcVBqbEt5aFFIXzYySHBZaEo4cE0ybVRmU2RybWxpTGN5eU85QVFKcWRuNEVDeDF2alhSSzV1aF94ODdSMXBB?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2026-12-24T13:03:27+00:00",
+   "topic": "Climate and flood risk",
+   "id": "276478e53397e60f"
+  },
+  {
+   "title": "Storm damage at Kruger National Park leaves parts of park without electricity",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQkRaRmNCQjdvNEZKLXRNdjNVVG1tTHpfcnVhNHBtZFhvbnByTmhWcWpGRktzZG11MXNzeWZtQ2NPOGc4VXpZS3VjZnRSaHVFc2hDNWdraVRLd3pHNjFHOEFuS1JVSW5uTU00NWUzQ0dxYkdNQVRWc1VONFBPSlg0bFF5YzhFQUNSNGNnRzRlTjBKeGl5QzBjNDNtVktMRGcxOWE4LWhhMGlRVFRCZWc?oc=5",
+   "source": "Johannesburg Sunday World",
+   "source_url": "https://sundayworld.co.za",
+   "published": "2026-12-24T13:08:21+00:00",
+   "topic": "Climate and flood risk",
+   "id": "06934a0aaee4a1de"
+  },
+  {
+   "title": "Pepkor’s +more customers targeted in latest cyberattack on South African retailers",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR213QW9YVk11eTUxTFVfLXNjVUNRRzN4LWtKVHluOVRBd0NLdGJId2dzTkloQVI0M2ZlWlNDbjN2czdlUjFCY3ZLaUEtUlJBQm90b2RENlEydVZYaTNmeTJyNXRWdjJ4MFJTUm80Z2x3bll2R1lhRDFKRno0SlRFN0tJUlZ6VTFTaklhcFRKc2ZVbENRc1hYdjNQUWVvN3hrZDE2Y0U4Y1A1NVdEU3dqcTgwUDdPSjVfR0tPeFdB?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-25T06:31:27+00:00",
+   "topic": "Cyber insurance",
+   "id": "d1aad9c06144cfae"
+  },
+  {
+   "title": "UPDATED | Under attack: The growing list of SA companies hit by hackers",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWZqTmhnM1FQczBJbFJPQWlmbG5GQmdnOWRkaW9uaVZfRHVvSEpfakE5TFF5a1dMeVhjVU02VllnXzM2QlpFZ2VveUVtMGNES3FjakpMWDlhSE9qZTk1aDA2YTI2RGVDYWRON0Q5MUdUaHRKM1ZyR2JxTXJSeURkQ1hPUmw3T2l1UEUxR1FUeUlmRno4cWpnaUU1ejVfeVpMNXo5VjBJOXRvTE0?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2026-12-24T12:18:17+00:00",
+   "topic": "Cyber insurance",
+   "id": "f70a82838be26216"
+  },
+  {
+   "title": "TrendAI Vision One™ Cyber Risk Exposure Management (CREM) Associate Course",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjh1ZFVmUzFUN0dQSG9ZNmFjVDljRVpzMWVCR28zc3RVeFBnZEI3TEtkNlhlbDYtWV9fTXE2M0NLQ1RWb2ZKc3l3NjVRek00TVMtbHJDOFRidXFWWG1QSllRQXBURnpjWFk5a2ZZOEJBOTlXMWJmR3I5Z0lJemRvM1JrMWk5NHRCR21PVDhRbnRyZ1FIal9lTGFSOFprTzFNRXlV?oc=5",
+   "source": "School of IT",
+   "source_url": "https://www.schoolofit.co.za",
+   "published": "2026-12-09T22:30:26+00:00",
+   "topic": "Cyber insurance",
+   "id": "e7bcbf4dbfd912a5"
   }
  ]
 }
