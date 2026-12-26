@@ -11544,6 +11544,84 @@
    "first_seen": "2026-12-25T10:43:57.076862+00:00",
    "category": "Results & financials",
    "sentiment": 0
+  },
+  {
+   "brand": "Investec",
+   "title": "South Africa inflation rises to 5.4%, highest since February 2024",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1ZVcEREYjQzdnl1ZEl2ajVLR3E5S2V0VU9hMjRJVFp0QXptWF9sbldFY0hTVGN2NUZYTGI4RjduVWZBSFZfWHlPaTl2U1NCVnBsSEpWYjMxd1NRY1JRbWE2clRFQlBScHhRT2ZmclRsVHV3N1hHVnBiQ25PT09iWEcwQksxMWR3dmk5TkdQM0oxUldoeGtYa0pCZ1BLdTdqaUtmd211WFZaWk4yTmJyc21n?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-26T07:01:05+00:00",
+   "segment": "Wealth",
+   "id": "46b09e0c51f7c1e7",
+   "first_seen": "2026-12-26T10:13:35.850986+00:00",
+   "category": "Thought leadership & commentary",
+   "sentiment": 1
+  },
+  {
+   "brand": "Old Mutual",
+   "title": "Mr Price, Curro and Old Mutual data breaches raise fears over customer fraud",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOVhNQk9GdUVrWFBPemx4TmptYW1zZEdhekZscEZDOGFWSm02Z3E5NFJmV2tIU253T09vZzctT1pWWWhWX0NXbi1naGJvcDVyMjBQUGNzOHZWNWp1WlFIRHFfSmhTQXVmbnlqTWE4ckdHR3phSlNMRWFyQlpjNEZtbWZESzF6NEdja1daczh4d0pIVUZvcXZYT01kRll3NzZGQ21yTWZDQ25TNTVVN0dabGlkYm4xdjI4RkUzNDRtcTBPMDU4MXRTTw?oc=5",
+   "source": "https://weekendargus.co.za/",
+   "source_url": "https://weekendargus.co.za",
+   "published": "2026-12-25T20:06:56+00:00",
+   "segment": "Wealth",
+   "id": "3d5210de1e41d933",
+   "first_seen": "2026-12-26T10:13:35.850986+00:00",
+   "category": "Reputation & regulatory",
+   "sentiment": -1
+  },
+  {
+   "brand": "Old Mutual",
+   "title": "Shopping malls worth R31 billion sold in South Africa",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTi16UE1XbENJajNxZ3YzYlBrSkk0N0g3bE50TE16M01KNDVFT3E2a0Q1MnF2ekhQcmo1Q3E4dnNidlNiNEwybWh0SmxRdlJMM1FfZjNVNHctX0dWemloS0ZOYzVlUDZZZjl2c01kRkVqVmpkbl83VzB2UHlSWENBTEgzaC1FZUQ4Y0tZQmpjUVRtODVmU2hoMVEtWjBJU1ZpWlRPVQ?oc=5",
+   "source": "BusinessTech",
+   "source_url": "https://businesstech.co.za",
+   "published": "2026-12-26T09:03:41+00:00",
+   "segment": "Wealth",
+   "id": "05f0c1abad7c074a",
+   "first_seen": "2026-12-26T10:13:35.850986+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Sanlam",
+   "title": "Sanlam Takes Majority Stakes in Two Indian Insurers",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0NkaEZxWXp2YzhjdVotZHBlZy1SOWljNm5idy15b0NZNkg5RUZhcV9JbEdaUUtQRUJ1NGtoR09OaU5vZGtQQjRMVTBkbmhPWDVuNEttWWgtMGI4ZzhZNVdkOElJS1VLc0VhSFh6bS1jUmdDWTJIQzFNYXpXNkd4cWExQmRWOWdBM0ZvU2hUUkx4S0RCUmEtQTdjMTM3V1kwUVJr?oc=5",
+   "source": "Business explainer",
+   "source_url": "https://businessexplainer.co.za",
+   "published": "2026-12-25T21:31:27+00:00",
+   "segment": "Wealth",
+   "id": "5af1c9e7d459175f",
+   "first_seen": "2026-12-26T10:13:35.850986+00:00",
+   "category": "Partnerships & deals",
+   "sentiment": 0
+  },
+  {
+   "brand": "Sanlam",
+   "title": "Do grocery stokvels still have a place in the digital age?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUhfN2JNdDB4VHJwZ3dQRWtvRDZqRGF6c1hOeFREVnVkdG4zekVlSm1CVHdJRk9JOF9Gd192RG5IaU1GYzdORnEtNmRTbE9lRnhPTjNLdnpmOTdXRDI1T2pWS3VuYXNlSmFqR0dBeWI1ZVNsby1MTDZKLXBZZDNQQ1FyVE93S2o2LXpET21pY3J5Nm9mdnZzT2VidWk?oc=5",
+   "source": "Bona Magazine",
+   "source_url": "https://www.bona.co.za",
+   "published": "2026-12-26T07:20:38+00:00",
+   "segment": "Wealth",
+   "id": "8efe7ce6e8acca3b",
+   "first_seen": "2026-12-26T10:13:35.850986+00:00",
+   "category": "Digital & social",
+   "sentiment": 0
+  },
+  {
+   "brand": "Discovery Insure",
+   "title": "South African motorists want millions from the government",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVpqRTNuSDAtdkpFbWNuLWRrbFFQNnFtNFpoanNKZ3pGY3ZUT1kyZmxDLUdRdFltUy10SjlHREstSnhhYmpVamxvelhRX3ZubUxGRWtVblM5aVl6aEpSdE16ZFFCbkpUcjVvRXhpOWpqLUZJUmlfSDF4RDE2QXktNktpbWRfbUZ2eEZHT1FXUVJEZHo3Y0VubjQ1YXRNSjUzU3o3bl9oeUlIRk1yNFlwdTAzclJaVXNsZ1RaZG1kdTliMjdMdlE?oc=5",
+   "source": "MyBroadband",
+   "source_url": "https://mybroadband.co.za",
+   "published": "2026-12-25T18:00:00+00:00",
+   "segment": "Insure",
+   "id": "de1f89a06696fb21",
+   "first_seen": "2026-12-26T10:13:35.850986+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
   }
  ],
  "topic_items": [
@@ -17468,6 +17546,105 @@
    "published": "2026-12-09T22:30:26+00:00",
    "topic": "Cyber insurance",
    "id": "e7bcbf4dbfd912a5"
+  },
+  {
+   "title": "GEPF explains why South Africans are taxed on their pension payouts",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXBWN2l5WDV1Yk1JYU9DelBnM3FiaWxneDJIU3NpWHFtZHlCY1ZWYzA0WjFfM1ZZcjMzMFRLQnhMbkc4bmxGSG1jRklVZjktU3R3Qkx2MUtqSUxxcTVUa2R4RkFrbXVlZlMwdTlEdVZ5cWM4QlFDeEs0dzA3LXRNMDNTeDIzRzhZaS1oVm55UGhuWFpReTc2dEV0b2pKQnI4VU1zSXlnRW5QZw?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-26T06:00:00+00:00",
+   "topic": "Retirement",
+   "id": "770e40ca89033315"
+  },
+  {
+   "title": "How to make the most of your tax free savings",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWNXeVdRcVhWSDV3VU1hNnBiQ1FkY0xaUzQ4N3ZxNHd5bkg2QUV0V2hvOEZJTlVNckR2X2J6UHBIS0xJbUdOdlhZMW9hQzYxSjZIUTRNSFVoOC1rM3gwTWJ5SkNJb0s5RGRJdlM1UmJ5MlVlUWJGVm1GMldXbHAzbVUxVFlYSkFRS0Ztdkp6VlJyS2YyVUtBTkZjdDJyZ0FaODk4?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-23T19:56:16+00:00",
+   "topic": "Tax-free savings",
+   "id": "ab7573f334a1982a"
+  },
+  {
+   "title": "What if the Deceased Estate is Less than R250 000 in South Africa?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXFSMUswSUFpYXR2THllb01ySFIxdDJXQm42b0o0Vm0zS0ptTUlKbmZUWkVwNURjOTFsTHd2b2pIU3pvbkoxdjhfRHdiWC1pVzVQczhITU14YUUzRGxIaHBraWw1cUFNMi1fYTl2Yk44RWl5dmdEMFR4amtlTUpLMWRBVUcweFB5VDdVUU1HdVJ0Y3l5NVRPM2FudnNobmtHN1pHZ04waldTZw?oc=5",
+   "source": "Burger Huyser",
+   "source_url": "https://www.burgerhuyserattorneys.co.za",
+   "published": "2026-10-25T07:00:00+00:00",
+   "topic": "Estate planning",
+   "id": "3e56c0985fded05e"
+  },
+  {
+   "title": "Financial adviser wins battle against debarment after taking colleague's R1,000 for air fryers",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVozOXNXSmRTNlU3dWMwT2xDNVlaa1h4UDJSLTZkQmFybEp5MnRHc0JsdkZLSjBRdXJ0VmRNbzVYRFFma0h3OE9HMkd0Nk1DZmdWZDFRbUx0ZGFEMGE5ei0wR0xYQTY0UjM3bWNFU21CMlotYUM0WjJGMmxCcjNRZk1faG9Nb0Y5SU1oV21GdGd5VnhmaGNTMkNOblJybGNuZ1ljRXg1S0RYa1psLVJRWTR3SGhZS3hZVF9qMWdBZnd3dFpBZjZkSDdZemZ0NlF6Ui1fVUl4Qm50NEpr?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-26T06:00:00+00:00",
+   "topic": "Financial advice",
+   "id": "5cbcb2ca7e3f0a0e"
+  },
+  {
+   "title": "Du Noon fire destroys hundreds of structures as relief teams assess damage",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdURuTnJ3ekNQRlozREo2MHhRZ09Nc1pubnhOZHV2WWg1SzItbTRjT2s0a2FVbGZuUll5THBzUkNwTVdVTXZUYVpIYm03bjBuSWdLLUYxS1hxN3pDc2lvLUNMRjRUZ2FjaEo0SzJOLUN6T0tiRndVUUV1UGRVN0xUa09TWkxudUFoQTE0Y0UySFlxTHB3ZERtRTlOWUh6c1lscXBJYXFqYWVjV1dYN2c?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-26T09:04:48+00:00",
+   "topic": "Fire risk",
+   "id": "f219a1ae066e28fb"
+  },
+  {
+   "title": "Christmas tragedy as five die in Durban fire",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQThYRFVxdGJ6T2RfVUJuNWVmcDNuVjRKMHBIaDZlTUpSLUxZYUdUSFYxVVpDUldqY0I2bWtGWml3Nzg3c3VHcmVkLTgwUWFpdnRWNWhWcVY1MjJNc1Fwd3ZKQnFQZEhvaTdqWnhKQkVvZjFZTk1haEs3QlpOV1BhSnBtUld5aEdrSHZJ?oc=5",
+   "source": "The Witness | Your compass in the community",
+   "source_url": "https://witness.co.za",
+   "published": "2026-12-25T00:17:43+00:00",
+   "topic": "Fire risk",
+   "id": "af875c4b30356b88"
+  },
+  {
+   "title": "City warns of extreme heat and increased fire risk on Christmas Day",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeE05amJiVXZkUF85OHNnY0dmWW50REdERmh5UTREdzNQbmVNbU1zWm0zNE9PbmhfTXlKNXczY0lmc2JzUWJmQ254OWxfV2IySFAycGJYcnhYbENhdVNBNWJSTHdXV1VzU1hKNW40ZFBrUUd1YnpGZU9sd0xHcVhxc1FRX2tzV0pyb2JTR0tCQUxZOVRlX2lIMnkxcU1IMnVQOWtHbVhvV3B5RmFI?oc=5",
+   "source": "Tabletalk",
+   "source_url": "https://tabletalk.co.za",
+   "published": "2026-12-24T06:30:00+00:00",
+   "topic": "Fire risk",
+   "id": "04608f982493b57c"
+  },
+  {
+   "title": "Kruger Park restores power after storm damage",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeERPTjF1MGY3aHh1TWpyMEF2ak5LNFhqSVpPTFdhZVI5UjY0TGRxVWREOEZKX1pPcXpyRWtKRFFISFFnLWNMOWIwaFlBQnREdWtDdFhacld6XzJvVERSOEpndWVWOWhycS1NNDg4MF9rdFBFYlpGQWVRU0RvT1V3UGJIamxtQTQ?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-24T15:30:13+00:00",
+   "topic": "Climate and flood risk",
+   "id": "024d18067200609a"
+  },
+  {
+   "title": "Kruger National Park ready to welcome visitors despite storm damage",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPME1EOHV4eEcxOE5aZmdxZ1kxNW1HVGF3MTJzZFlCM1hLRTJHZGJHRW9EQWprVE5UNjBReGdjbEpXTlVoS2liXzEtazZQbGY2MExfT283ZEEyeEZBZ0loYmM2V0tjdFhoVTVhMEdOYVI3aWxRR0lhZnBSQ09PVE5pN2dxSi01UnRaWkZ5ZklKUXVXYldjcGpSOHU3RXE1Uy0wVHo4dFNXdUE5UXcwcmVlTnduRTk?oc=5",
+   "source": "eNCA",
+   "source_url": "https://www.enca.com",
+   "published": "2026-12-26T09:33:29+00:00",
+   "topic": "Climate and flood risk",
+   "id": "3bea5818cc29365b"
+  },
+  {
+   "title": "Kruger National Park storm damage: Which camps are affected, and can you still visit?",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVlBXRmFreDNzRUNqZ3JGSjdEOGRCS3JsaHhLX2JoNjMxS1RqQndSWTlZN0c1YXRUSzBNNllIQVNYRmVfbmx2b2RxaHVad2QxaVR5RW5BUm45eU1hOVVQVVJPWlphNG1scm1DWXNlX2hmTmM3bEVZTXRJRnpmNkQ0d0xoTVFzZjRQRFNHa3A3ckpYMm5QcnJzdkhfRFJwSEpQOEZVNmQyeGlvQVBPMEdVTnBQSkhYOHBrX1JwdA?oc=5",
+   "source": "The South African",
+   "source_url": "https://www.thesouthafrican.com",
+   "published": "2026-12-26T09:11:40+00:00",
+   "topic": "Climate and flood risk",
+   "id": "4032a5c8887b1675"
+  },
+  {
+   "title": "Pepkor, Rain hacked - with millions of ID numbers, email addresses stolen",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHk3MUZxd1haYVM4VXFoSHFUWjB5Y253Wl9NcUVfOVptTjJIY2p4SVNuOVNfR0gxaHU0RkJDUHQ5eFhNMjl0MWllRzNibDloOUtzc0FxaGprT3U5YVRBYmdURzR2aXlKSlAtTFlBbnBWcDlPMndXX1Qxa29yMTE3b2hBaU8wWXlsWE4yRDU5UHNQVi04S3FGeTN3X3Fqa2tyUkE0UXFvU1ZnSWdtN2c?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2026-12-24T12:00:43+00:00",
+   "topic": "Cyber insurance",
+   "id": "74f3e624b512bb7d"
   }
  ]
 }
