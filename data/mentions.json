@@ -11622,6 +11622,32 @@
    "first_seen": "2026-12-26T10:13:35.850986+00:00",
    "category": "Other coverage",
    "sentiment": 0
+  },
+  {
+   "brand": "Investec",
+   "title": "Ten Breakout Stars of South African Rugby’s 2026 Season",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX1cyUzl0N082bERuSnFHNHltY01QTENPMWs1LTBESlBKWTJpdEhqaWZ2MnZGNk9YTkk2bVJEVlZ0SFdhdXdlUGcyMkhvZXp2UC03MDEtZDk4Q2dIb0lsVzItWU8zd2N6N3A1bWVLMlFyTHFVck1nblJKRE91ZHFBSkZB?oc=5",
+   "source": "Ruggas",
+   "source_url": "https://ruggas.co.za",
+   "published": "2026-12-27T06:50:53+00:00",
+   "segment": "Wealth",
+   "id": "559d1fc502d71974",
+   "first_seen": "2026-12-27T10:27:43.493713+00:00",
+   "category": "Sponsorship & events",
+   "sentiment": 0
+  },
+  {
+   "brand": "OUTsurance",
+   "title": "One South African insurer has not reported an underwriting loss in 26 years",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHZlYmtHZHVzYjZjMlRIWG1GZ1dNUUxObDE2Z3daZHEtNzY2Q2dyZG5xSWZpT1BsX3hiV3BId3lyc0p4Wk42UFFOMDA5Z1MtTEl6bVhfSmJRUVg5WTR1X0QybkRUUEdWZXZjUmRrVkVNTmVNOFhiWk9rVUl2bHdYdEp3Smt0VC1fcWhQWVYtZldacU9sOWExdVdaUzR1RUVTRmU4TWxUOWlINnhkRTRYQl9qNFpPSVFuTGc?oc=5",
+   "source": "Daily Investor",
+   "source_url": "https://dailyinvestor.com",
+   "published": "2026-12-27T09:30:00+00:00",
+   "segment": "Insure",
+   "id": "a8d6aa25b49e318e",
+   "first_seen": "2026-12-27T10:27:43.493713+00:00",
+   "category": "Other coverage",
+   "sentiment": -1
   }
  ],
  "topic_items": [
@@ -12119,15 +12145,6 @@
    "published": "2026-09-09T07:00:00+00:00",
    "topic": "Fire risk",
    "id": "d298ba037989aa3a"
-  },
-  {
-   "title": "Does Home Insurance Cover Fire Damage From Heaters, Fireplaces or Electrical Faults? -",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONU9TcTE5THh3QlhaSDVUYUQ5LWZvTjlWT3lNSDN5aEZ0VmwxdEFpRjFnem5TSXpKSlZKTzlFeDYtbUpsTWZGbGlLVXdOcUhwVnNmNkZyelpmVHJqYkV4dDRaNW1fSTMxX185YWU0a19PVUE1MjBFckFnOGJEWk1uUFpjMW5INEpQQWxMRFNjWXBIdw?oc=5",
-   "source": "indwe.co.za",
-   "source_url": "https://www.indwe.co.za",
-   "published": "2026-06-30T07:00:00+00:00",
-   "topic": "Fire risk",
-   "id": "b9371c7e07cb3b3f"
   },
   {
    "title": "Why South Africa’s changing fire risk matters to insurers",
@@ -14092,15 +14109,6 @@
    "id": "d7c3567fc4d412ed"
   },
   {
-   "title": "Home Insurance: Why accurate information and occupation certificate matters.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDNFZ3lZZGV2WDRoMEVwUXVMRFMwdFhqT1FjODFTS2hPMm1WNy16a1YxaFdzWE9zbklreVljUzdhOFBxajNpOXBhR3Y0V0t4ZlNuOUk3Qy1rNXZKdHU3VVJ6MEpGSkJ2akFScGJseE9mSWNOOUxSTFdQTElJeUJLelliRWlLcnRjdnZsUFVIYmM4LVdWTmx1eXFldWJzbVhXUUI0Z2ZfVkRtTDhYN1lV?oc=5",
-   "source": "Wallstreet Financial Services",
-   "source_url": "https://www.wallstreetfs.co.za",
-   "published": "2026-06-30T07:00:00+00:00",
-   "topic": "Home insurance",
-   "id": "c1f425e4df451503"
-  },
-  {
    "title": "192 Alexandra households affected as flood damage leaves families displaced - LNN - Network News",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQkswV0Z1dnV3bHB6RWFNcWZ0YXVyZEdNcUxrZHRRQkdQdUprbmMxbFJSVWJsNzlaenZyZHFFV2JrWHl0LUtqLVZmUE1ZRXpvaW9EYVozdFhtank5cUEycjMwbVpmb2R1MXlBU0Rvc3dmTjQxQmhWNGVhUkpjbVJCRjdmcmNTa1M2RTVRQ2lZVjZrR1B3bHExMGZBNXBLenFZQUw3ekwyYjRHWFFvSGNqdHBQSVlCVXlrc3FqZllISDdNejNtRnc?oc=5",
    "source": "The Citizen",
@@ -14423,15 +14431,6 @@
    "published": "2026-11-26T00:00:00+00:00",
    "topic": "Climate and flood risk",
    "id": "c5406dfe9ba5efd7"
-  },
-  {
-   "title": "Mitigating and adapting to climate change",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRk1ONmxqbWd5Tng4U3VyOThfV2lNSkhkb1M5VHhXUEozN2x2b2NCcUF3eTkxZ1YzRU9QNERpakJHQWZrcFNuSUhoZlkzaTg3Q3ltMTJ2MkprekJvMEZibEMxbnBsZzBMa0t4aEpTcTBHZWhNM1ptVWpETHZuWXpBV1MyNjJLZmplM3NZN0tKYjVDajhtUVZVNVd5TlZDRUhhWW52M3VLdURYcXpHa190Vk8xSUtXVmEyU3hOR3VOeGxhN01iRlRuLXdZOW4?oc=5",
-   "source": "Reserve Bank",
-   "source_url": "https://www.resbank.co.za",
-   "published": "2026-06-29T11:23:48+00:00",
-   "topic": "Climate and flood risk",
-   "id": "4232ca85c621a217"
   },
   {
    "title": "Indigenous leafy vegetables: Climate-smart lifeline during droughts",
@@ -17645,6 +17644,123 @@
    "published": "2026-12-24T12:00:43+00:00",
    "topic": "Cyber insurance",
    "id": "74f3e624b512bb7d"
+  },
+  {
+   "title": "‘Now I’m a SASSA pensioner’: Man reveals how his retirement plan collapsed",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkNkejJMMU1DSDdVQ1pJZlFIbUpQcEhHQ3VEckRJeDl6TkpES3VQTTZWUFhLOXFLckd1cGxFbFliWTNNczZCTERiU0IwUFlPOGN6SVJqZkxLSFFZRl9IdXViVFQ2aEdGXzJnZ3QzYTRJeW81UldEanhrVFFjcWZJZjF4U3I2WlB2aHBhc0U0U0ppQXZmMlQ0R2h0OGVRa29kcGdGZHZhdk5BT1VZMUN2a09pTUlLOV9XUENz?oc=5",
+   "source": "The South African",
+   "source_url": "https://www.thesouthafrican.com",
+   "published": "2026-12-26T17:22:47+00:00",
+   "topic": "Retirement",
+   "id": "09d5bfe7714c7639"
+  },
+  {
+   "title": "Two-pot withdrawals: Are we undoing our own progress?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGpQVE5pc1VlSGJqS2YySFBlXzJDWW9rMldJZUV6VURiSkZaai1KZGl2b1lnRlNRU01HSWZYZHZ0cU0zYnlLeFpMUF9oaDloVlVVa3F4Z0lKLUx0MjBkcmYzYmZLdEFCUHJXeG5ERE5KRlZYN2dIc1ZMNmFXdDZEWFVkQS1kRXkydGJpMnlqZXN4SEJjSG9tMw?oc=5",
+   "source": "Smart About Money",
+   "source_url": "https://smartaboutmoney.co.za",
+   "published": "2026-07-22T07:00:00+00:00",
+   "topic": "Two-pot retirement",
+   "id": "86490aad2530667d"
+  },
+  {
+   "title": "Estate Planning",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EVkFZLUgtZWRyZ3Q4SGhtSGNBNzgtNDQxTHdHR04wenpCVDhoN2ZnblB2TFpJWE9kWmZQcG9LVHlYTEJ6TkVwSHVLM3F5d2hPeENmQkpzTUJWaElSeTFtM3ZaNE1YakFzVzRnWWxUd0NCNGNOaHBpcQ?oc=5",
+   "source": "Abrahams Kiewitz",
+   "source_url": "https://www.abrahamskiewitz.co.za",
+   "published": "2026-12-14T17:09:33+00:00",
+   "topic": "Estate planning",
+   "id": "fa7ce3a5b27ea3a7"
+  },
+  {
+   "title": "Selling Property from a Deceased Estate",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWVVRNkdDenZXYWtYaUp1TFo5WW1RTWM1S2hHWkhETmZ1aXpOVHVXYUxGajJwQUFDdjlhZlh5R2JkNUJaX201cUl0RWZUOTFCMUd4ZDNFOWN1WWNSN2o4YnVFXzMtYVFNb2xsWFVXY3RVU1pXenQ1blFlaDQ0Nkl0ZU5ORlltekE?oc=5",
+   "source": "Meyer & Partners Attorneys",
+   "source_url": "https://meyerattorneys.co.za",
+   "published": "2026-09-11T07:00:00+00:00",
+   "topic": "Estate planning",
+   "id": "58e0e9bceeea74b4"
+  },
+  {
+   "title": "Cape Winelands crews monitor Middelburg Farm veld fire for flare-ups",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLTBoM0FPZy1mWnRtZGdVVlJ0ZFduRERWdVVCbXAzZnNpdUpiVkV2OVE0M2w4aUliNHJwR0VaWVY0MTFBS3FRV0VZMlNCdF9SUG54dlpPZVoxZ2VwRW50cFB6cHZ4c2VfVUdkZ09pSkNvVmYyR19xNEp1c0t2WWRiUUZ0aE5EaU9PWFdMRVdtNjdvWS1hTlVYZGFfdl9fU2IyRnFwdGJR?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-27T09:18:57+00:00",
+   "topic": "Fire risk",
+   "id": "72e3c7972e276a79"
+  },
+  {
+   "title": "Du Noon fire destroys more homes on Boxing Day as Disaster Risk Management issues update",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdURuTnJ3ekNQRlozREo2MHhRZ09Nc1pubnhOZHV2WWg1SzItbTRjT2s0a2FVbGZuUll5THBzUkNwTVdVTXZUYVpIYm03bjBuSWdLLUYxS1hxN3pDc2lvLUNMRjRUZ2FjaEo0SzJOLUN6T0tiRndVUUV1UGRVN0xUa09TWkxudUFoQTE0Y0UySFlxTHB3ZERtRTlOWUh6c1lscXBJYXFqYWVjV1dYN2c?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-26T08:32:34+00:00",
+   "topic": "Fire risk",
+   "id": "33097d46ff0a7bc8"
+  },
+  {
+   "title": "Du Noon fire leaves families homeless, four injured and 200 structures affected",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWW5xdTdKeHBnNExfaVJKS1JfYlc0YUk0MUhiRzJ3dGF1d0szR3N2NnBCamdUek52Zjg1Sm9Ud2FPYmE5NE1ydy1PczZBd3FfR1Fka2JNcHR6a1lxZllXcGV2emVXV3FFa041WmFYSS00V090cFZGemROa25vZVJtUEY3ckcwckJoUFpxSVhyMEdZa2JkMEZMbGw5aEJSMEdjbDJiWHIwZG93cTlZSzVWT0s2MG1BWDBrazdEWFQzaWs?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-26T12:09:10+00:00",
+   "topic": "Fire risk",
+   "id": "1350a32df040f00c"
+  },
+  {
+   "title": "Comprehensive Car Insurance",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHl5T3RuanFvdnFCOU9hUHNyekhzVGZyYXZkdzloMXdXUTVTd3h2NlJmOEt0UDB5cFFyMWVsWHhjVE9LeWRna0ZnNE1ZZnZkNXN3MGhPWmx0UVg1MThFdl94dWotSUhHclhwU3hEOFNnMVRGMXlWRHdxaU1rd2d2blpYeG5XTTFENHhvTVZBQ3lJNUh4cTdpWGJyZGhXLTVYVkFwSGh4R0I0ODR6TG5xWnJ1ZC1LNHRSQ2RjcW1KMHA2RjVnWHZxY1NJS1ZJMTVzbThucGhyWnVudWtHcWhxNEYzdlh1Zw?oc=5",
+   "source": "First for Women",
+   "source_url": "https://www.firstforwomen.co.za",
+   "published": "2026-11-19T08:00:00+00:00",
+   "topic": "Car insurance",
+   "id": "1713c65cc2aeec2d"
+  },
+  {
+   "title": "DRC floods claim 115 lives as Ramaphosa mourns victims of Kinshasa disaster",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDkyai1lLVYwNVJqckEtVERLZDVTeHFBUks1UWt2M1ZTbkQxRlVFQ3N3WklOcGJhNjVpMTlLNi1IbnlZZE11TG5HRnBSYWlUdkVHYkp4YUQyTEdzWnYzXy14aTBkWHZkRTVIdThNcEVHa3VPWlpabFI0a3ZyYnhCOHdhYTFtUDN3RXBLWnJPbTk3OG5tQk9Ya3NlZTQ2dGZ3RXdEYW1IMTJ1TlZIR25tUlV6SGhwck9Q?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-26T11:42:42+00:00",
+   "topic": "Climate and flood risk",
+   "id": "1668e024be4bbcac"
+  },
+  {
+   "title": "Dept. of Education: Somotha Primary School: Renovations to Storm Damage school. CIDB required Grading is 6GB or Higher. Contract Period 08 Calendar Months",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnRFhWd3JvNjVJQ2EtSEFXT2dPMVVsX3piWWZIOG1xSGFPaXR0UHhSOGZKV3VlVXU0RmRCSkprakNYbmN5aHVEMFN6QnZJLUE?oc=5",
+   "source": "rfqGuy",
+   "source_url": "https://www.rfqguy.co.za",
+   "published": "2026-12-15T08:00:00+00:00",
+   "topic": "Climate and flood risk",
+   "id": "6aa4e2a2fedf2585"
+  },
+  {
+   "title": "Coinbase says hackers exploited bug to steal corporate cash",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazFaZXZqT0tjRGpseXE4LWpabjNMbkpuUE95ZkJ3OENzU1VrVFhsOXV5NkpXMjhyMGpfVmZPSkpDWVM2WXV5Tk1ZbmJhTFBZVVhIRTYxb2x5bXQ3T3B6MGljdl9LenZ3SGp4YXR2M25HUVgxck04aklfblo1NmhjZThWam5kb2hGTmgxaFhvblM4VmxDTXZ6Sk9IWVVsa2tBRWVROVY0Z2l4YXBJdm1B?oc=5",
+   "source": "TimesLIVE",
+   "source_url": "https://www.timeslive.co.za",
+   "published": "2026-12-27T10:00:00+00:00",
+   "topic": "Cyber insurance",
+   "id": "b24754c088b2da47"
+  },
+  {
+   "title": "AI-powered hack hits over 50 payment firms in first known major hit on China",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnQwaVBjVDRWTkpYMTVKSWxzUzN4djM2dVFuVWZSTVN3VUgzVmN1SHRNUEwtU3NrLUphTjRNSTRhalJuTmdmQTRrU2NWbVZ1cFg5WnhEOUxQVGExWElkWVlGXzdNR3FDS0NqbVdnSGQ1b0Ywa1dMSHdxeWdnWl84RFQ4bGkzaUpHQWNvWFZzS095dHRWbDhoRGdJaUs4X0xiWDB6TGRGcEVadXp6TDhfSFNCbWRlMHpxX281NnRUbF8?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2026-12-27T06:04:34+00:00",
+   "topic": "Cyber insurance",
+   "id": "ceb1cb27733d83d1"
+  },
+  {
+   "title": "Artificial Intelligence Intellectual Property Cyber Risk and Robotics",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAydDMybVRMMXBOSDY3NWxsVzJnR0hxeHNDckJUd1JlZXNfSC1QblRNNWpKUzFpWVVNc3MxbXZFdUFOT29iRFdxOEJIZWxqWlNHNUR1SmRldGxETGNBTTVDRzhaRjdGVWNuNkx1VkZ1dDZYV3FSclBN?oc=5",
+   "source": "Wize Books",
+   "source_url": "https://www.wizebooks.co.za",
+   "published": "2026-12-25T17:58:39+00:00",
+   "topic": "Cyber insurance",
+   "id": "4a8f1676626769e0"
   }
  ]
 }
