@@ -11648,6 +11648,19 @@
    "first_seen": "2026-12-27T10:27:43.493713+00:00",
    "category": "Other coverage",
    "sentiment": -1
+  },
+  {
+   "brand": "Coronation",
+   "title": "Coronation targets undervalued stocks amid AI market surge",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaEFGamVEQW1lYXZ3R2hKckdnWi03ZlFqRE9OQUpoVHZweUwwX1I0Tl9DWElHRW10QkNZelRBSUd4SHRSM2VVVWpkOEJNOU9VakY0UmZDUEJNQURlLVJ2dXBHakEyUkE5X1FENU5NM1NsMzBKcEF5V281U0FqOHgyNmVTRk5BTkx0ZlJsQ2Z1VC13X2Y1bFpXZFNfRjBvNVJQT292UVU5VVJTMWpzSFo4ZXhKanZDVXpUS040LXd2V3NSd2sxZUE?oc=5",
+   "source": "Business Day",
+   "source_url": "https://www.businessday.co.za",
+   "published": "2026-12-28T04:14:00+00:00",
+   "segment": "Wealth",
+   "id": "93cb9c8690bbbbd1",
+   "first_seen": "2026-12-28T11:45:28.073004+00:00",
+   "category": "Digital & social",
+   "sentiment": 0
   }
  ],
  "topic_items": [
@@ -13621,15 +13634,6 @@
    "published": "2026-11-25T17:09:31+00:00",
    "topic": "Climate and flood risk",
    "id": "4413970bb3a5aa8c"
-  },
-  {
-   "title": "Storm Damage Repairs Benoni – Water Ingress Help",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzFMeGZjdFFKRG9wYlJRRHY1cHEyTlRDSUNzV3FNbWVzWl9GVVdjSUtTWVVDSkZLdHMzVGdLa05kbHVoZUc2ZEpLT0JpODkxQmV1M0I2SUdMa2w5ZVc2Q3pZN0dLeHFKLXo0Z2VwdFlRR0FCZW1fS3Q5SDAzenBJdW9samljN3RjMFd0aUtR?oc=5",
-   "source": "buildingcontractorsinbenoni.co.za",
-   "source_url": "https://buildingcontractorsinbenoni.co.za",
-   "published": "2026-07-01T04:34:55+00:00",
-   "topic": "Climate and flood risk",
-   "id": "5cf269c1cfeaef80"
   },
   {
    "title": "When climate risk hits property value",
@@ -17761,6 +17765,105 @@
    "published": "2026-12-25T17:58:39+00:00",
    "topic": "Cyber insurance",
    "id": "4a8f1676626769e0"
+  },
+  {
+   "title": "Verstappen says he considered retirement over F1 engine changes",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVEzRWUxR3djeDQ0ODRYVHJGa3pPcVcwUHdieWZDc25qQ0NfVTd1UW9wNzNEUlRzaG1DYjBjTXBuLWhRSVpMVWpjdThFTHp5c1dkMXV0SmU0V0M5RWlvY09qRHlQN1Z5RWpaSnZGT3REUFIyZ3pDVGtUOXRfQk5hQmpiRnpBMDltbGtOc3JqTVc5SFpsc2pXaVFNREtJUFNiNDhRd0FJQzJkQjFtcll0NXBR?oc=5",
+   "source": "TimesLIVE",
+   "source_url": "https://www.timeslive.co.za",
+   "published": "2026-12-28T05:48:49+00:00",
+   "topic": "Retirement",
+   "id": "08a494f0e7aa968a"
+  },
+  {
+   "title": "R1.2 million stolen, R20,000 in ‘goodwill’: Retired teacher’s battle with Nedbank",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTE4akxHLU5fMFp3ZEVqeTkzVUZPWjF1VVgxN3BoRkc0QWh1b1pvZHczTnVXcE9IeVNxNGVfY2p2N2h0UkZUeUlzM2JaN2VMTEhKNzYzWlhnTWhGaEhCeXNESVhBSnlWVmJpN0FoTFlXZTY2QXppQ0VLOUFSdDI4Wi1jN2oyXzg1cTM1bkp4NnZ4ejZoaC1MVE9HNFpkWC1rYXI2TEU5VG5CVjBncWVHQ0pxdnNFTmF1RWxKR2tObXZTbE9X?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-28T08:32:48+00:00",
+   "topic": "Retirement",
+   "id": "9d89530e1d924765"
+  },
+  {
+   "title": "Are pensions taxed twice in South Africa? Here's what retirees need to know",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUpSN1ZweEZzdmNmTEs4ZlhtV0xwVU1zUmdITVJqeXdvUHFvRlJMbjNMVDNsUVVxTmVJVDU1WDN2X3Zrb3h0dmVyU01JSFdhVzZiU3ZCeHlWOTU3d19aQldEVVZmS08yU25RWURRQ2FncDhNTW1LWWwxWXZxb1g1ajZSMWEzTGQ2R2EyaUhpZ2Z4cWlya0ZjNzBMS3U1a2pBX0lKQklfVGdrZE5VNHBHTDNkU0o?oc=5",
+   "source": "DailyNews.co.za",
+   "source_url": "https://dailynews.co.za",
+   "published": "2026-12-27T06:28:22+00:00",
+   "topic": "Retirement",
+   "id": "6d470fe84ebf4e70"
+  },
+  {
+   "title": "Son wins right to share in R22m estate despite being excluded from mother's will",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNFVZNGNOeUFZYk9USDNpX1k5RUsyZDBUZGJkbXZkY3hNOU9sRzNlTlZDSjhEV0hHV0pWdUpPdG94YU5xUU9valg5dXhjMVgwbWFTRmRlQUtLLVAxV00xY0RTVUpLYzFXMXFkR2F4S0xBdUpaTENsMUMxUEVfSWk3Ui0tR29oSWstWDI2Vm1TT0RYWTByd21sTmF5SGZyR1lCWGdNZGdfN1AtS1Q5SmZla25zanlxMThfMU01WlhCX1pkQQ?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-27T12:07:46+00:00",
+   "topic": "Estate planning",
+   "id": "5bea86832baf02c1"
+  },
+  {
+   "title": "Veld fire warning issued for parts of Western Cape",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUs5RzcwdkZTY1NQV0ViT2RKdTBQQjdCRzlnZEdYdTNUYzNJSXRHU3o4am82Q3FnT0tKY3FsZlFRNHhYYm50cnVHVWF6TXl2ZjRKeXNwUE84Q01rQmtobkJvM2dhRjlvUDFpUk9XWi1DbGkyMG9mdDY3bGRWZnNlb2xQRnYzbW1SZGlSX2xB?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-27T05:22:27+00:00",
+   "topic": "Fire risk",
+   "id": "ef0f0c32ecf73aa1"
+  },
+  {
+   "title": "KZN family shattered after Christmas Eve fire claims lives of grandmother and four children",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUm9Xa25fZmNkSDFnSmhPX0F6Sjc0aGc2V24tUzlYN283QXpjN0duNGdoeTltOXRmUENnYjg0T0dOZVU2ZXBtMkozR3lYMGJ5cDQzSkN5X200QmN3UnNyNjVfTU10NjlpajY2NW00cDNrWFk2WUR4WTRyVmV2Q2NVYkJNTkludkhlaGJCT1IyZ2RTNkVtUEN3djYwaHZfSlVkRlByT0tjWmhGOGFGQ2ZDa3hpN2NqN0kzRXJDb25CLTZnRGxVOUdkM19Oc0x4UjQ?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-28T08:00:00+00:00",
+   "topic": "Fire risk",
+   "id": "198a9bf2b6021fd7"
+  },
+  {
+   "title": "Festive season fire toll: 9 dead, thousands homeless as blazes sweep across SA",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM05mZ3RzNE9Xa0FfMDFOU0VGeDRwRnlkTmlqMEM1eUxuQ2RHUi1mU3ZjSE5SSnJRcHFITjU3U0xYU25sMmo2MDQ0c1dmZU9NLWE3N0N4eWxMSXBCX1pEMTdueXowSWFGT25mek52ZDh6ZkVyb212UU5rSllCcWRfMnJDaW5CakxOVnZEWHdla2phMy1FS3pfMUFObVBOY3k5NVlJdmtFQUZKMFJnQW5zX2JxUWM4RVpKUTVBMmZUSFhuYXhj?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2026-12-27T11:03:05+00:00",
+   "topic": "Fire risk",
+   "id": "c85fd0aa8a7dcf91"
+  },
+  {
+   "title": "City warns of extreme heat and increased fire risk on Christmas Day",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmFnTEJacEhJbkhZY05odnNsWEkxUEM0YTNzQ2hsYUoyYXNIcFQzU3JCNm5nSkZlWEh3d1lKVWJPaVRCWUdpWXJVcXV4bmRIcmMxdkJYZ0w3SW5LX21GMXVJaEEtSVg2SkFuV3dYWnR1MWZzZ0NyLWduT2c2TWM1QVJCVm1DN3FKRHhrdFBteUJaZ2xOVFZNaUV0X1F2X29BU3lTbnNtcmE1X1M4R0lyNnpfNGxnSVNmMFdEYXBR?oc=5",
+   "source": "Constantiaberg Bulletin",
+   "source_url": "https://constantiabergbulletin.co.za",
+   "published": "2026-12-24T06:30:00+00:00",
+   "topic": "Fire risk",
+   "id": "7ba171ee25909985"
+  },
+  {
+   "title": "Car Insurance Quotes Centurion | Weelee",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zeWkxaG55Rk1IVU5Qa1BtYldoVDU1S2ExM0pkNy1TaUFFYjF1RVVWZC1xX2VITFBVR2s0QnFYMHcwQ0VBbEIybFR6R1ZBakJxNzFzV1hON0czY0toZTRN?oc=5",
+   "source": "HJ Bosch & Sons",
+   "source_url": "https://hjbosch-sons.co.za",
+   "published": "2026-10-10T13:33:03+00:00",
+   "topic": "Car insurance",
+   "id": "3aad817d35fe0577"
+  },
+  {
+   "title": "Kruger National Park still afloat after disaster floods – and packed this festive season",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGNlb1FOazV2TVE2Qk5SUUxBQlpKbkltX2EzOHNRTUF4V1pwQk9nQWhjRnpvb1JqWTJxNmxNeElpeW41TWRyWGh1X01KMEFRRlhVaVo5bUhRTXFkX3F6UlZEclY3bkVlei1VMFFFbXlPTG5tWWFuczBHT191Q2cwbE5iRnNFQjZxRFV4ZGFONlozQWhBTVRvTmNaX2ljNzVTZkFxSWJLNVk1d1Rpdlg1VXdoaFMzTFBGNmc?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2026-12-27T20:55:39+00:00",
+   "topic": "Climate and flood risk",
+   "id": "b5b576102e5635ad"
+  },
+  {
+   "title": "Credit card details stolen in latest hack on Australian retailer",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVViOUdvWjU2dlduX1JIWFJ1OF92VElwWXhBM2gwWFRGaTMwNVpiemt6LWMydmxJU2xBLUQ3d0V0LXh0XzdhX2g1Q1FxMnpLNmJpXzh4ZWxTVEdMUFNBWjVuV0R6alp3c1kzU2pGazFxTmc0MWFDTWU2MXZaSzFCaVJEUTNKM3o5bG01Yl9Ec2gtcl9mQmVtQ0pwbjdXenhkazFqb2o3b2lsT0c2R1dBcA?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2026-12-27T11:40:00+00:00",
+   "topic": "Cyber insurance",
+   "id": "5797ed89e3bb9490"
   }
  ]
 }
