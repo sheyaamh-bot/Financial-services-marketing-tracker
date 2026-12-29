@@ -11661,6 +11661,84 @@
    "first_seen": "2026-12-28T11:45:28.073004+00:00",
    "category": "Digital & social",
    "sentiment": 0
+  },
+  {
+   "brand": "Investec",
+   "title": "South Africa bracing for disaster this week",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1JHZ2daZURBeURwQVNxeXFCdHNTSHdnVjZWbFJnM0FnZUhHWDVQLUsyVXVGdXZCZ29rTVFwN3FlUWxVREMyVWdyYmRCT05FU0lhQVEzd0NBTm1Qc1hwNGtlaDBrY2JTbkQ3b1VyN3dTaUJ3QkN6MkxnanNwemtOMTE3OFkzSkhreEdLSUNsRnlUNVpwRmxPVFdjN0M3UkNyOUE?oc=5",
+   "source": "BusinessTech",
+   "source_url": "https://businesstech.co.za",
+   "published": "2026-12-29T05:04:35+00:00",
+   "segment": "Wealth",
+   "id": "ff403e8307a941f8",
+   "first_seen": "2026-12-29T11:14:17.868767+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Investec",
+   "title": "RG up and running again",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GNEFzSHFzSzJBVXVMMHlhSjY4MUZlQmJ6LUhXREhkYmRYajFKVXZJZzFhYk9VWkZqVkxhN1pIVzBhT1hTWDVvZERaS3h1aklQMnRmd2dVZm8yblJ2N0pWaHY0OA?oc=5",
+   "source": "SA Rugby magazine",
+   "source_url": "https://www.sarugbymag.co.za",
+   "published": "2026-12-29T09:18:57+00:00",
+   "segment": "Wealth",
+   "id": "03bcee45b9d7366c",
+   "first_seen": "2026-12-29T11:14:17.868767+00:00",
+   "category": "Other coverage",
+   "sentiment": 1
+  },
+  {
+   "brand": "Old Mutual",
+   "title": "AVBOB offers free aquamation to families affected by Cape Town funeral scandal",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQkNsT2VCYkxOYW5TRjhFOW5XbUdJd0ZiTklzTkdORFFZVDVqb2RicUp0VXV6TVppNUFqR1hxaWliZ3htN3FyVUJXYmxVX2ZGbmNvSjZsZnpHWV90LTByOXJOcXFGUnYyYXNmSjBDeUN4MGVmTGdhRExwWVhDb3hwMWdiY3lienFnOVpaaVREN3JZdVFmenpESWktc1otc2xUbGlMZmtvZE9JVm0wYzBhaTRuZk9nNkc2V0dRV2F3eWE?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-28T09:59:37+00:00",
+   "segment": "Wealth",
+   "id": "18e8ce744a82caeb",
+   "first_seen": "2026-12-29T11:14:17.868767+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "King Price",
+   "title": "What it costs to insure a Toyota Hilux in South Africa in 2026",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWJtMUhTWXRQNFJqVlh3TDBBM1NMdjI1TnhsWUNfd1lYNUpTSDdxODhzdGF3X1FsLXlHUGttYTBMay13dmZIdUhjR0dpTEs0cU5vYmQyakdpaUIxbWlNTHBjUVdNMFIxSWV4bFhtRjEwQzRmZWd4bm5uRTNWY2YxMk5XVGtKOW84SmdWUzRyTFJLMFp3RXVwdFgwZ1k3bi1JVFg4?oc=5",
+   "source": "TopAuto.co.za",
+   "source_url": "https://topauto.co.za",
+   "published": "2026-12-29T07:44:13+00:00",
+   "segment": "Insure",
+   "id": "a9d98be646f649ad",
+   "first_seen": "2026-12-29T11:14:17.868767+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "OUTsurance",
+   "title": "One group of young South Africans built a R145 billion South African insurance giant from scratch",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV1ZUZ2VsbHdEQTFXaEoyaGhUU2RYbHdRY3VqMVFNaVhwWmtaYU1iSWZtdk5heEhpd3BvbjM3NTBjLTdYN1lubVliQUE4Y1hMU0JBY1FTVTNKLUMyampXYUR5QW1PMTJSY1VxdmxuMWpDUlZiaXZHelBNWTdyRk5xSUN5c1hBODV1SUJRM2xoQ2VMckZjaWZHSVY0MmRWX3pmY093cGhpU2FpRlFYZEQ0bzF4eE5IbHhCOFJzZjNwVTZMY0VjZUdPVlM3X3BWMHpWLUthTkFR?oc=5",
+   "source": "Daily Investor",
+   "source_url": "https://dailyinvestor.com",
+   "published": "2026-12-29T09:30:00+00:00",
+   "segment": "Insure",
+   "id": "713a42874f2170bf",
+   "first_seen": "2026-12-29T11:14:17.868767+00:00",
+   "category": "Other coverage",
+   "sentiment": 1
+  },
+  {
+   "brand": "Santam",
+   "title": "The Five Biggest Acquisitions in South Africa This Year",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlBRUzd0T0t1MzNJWVdrejdmajJTYlpNWGhkSjV1N0xsRG5NZmtkLW1YYVJmUGY4enRpNUFwNmJaWHROMGdzeEVWTy03N2ZzSU1sQVZqMERPZlJjN0tRMkhYejZFMXlzSVRGX2RoYm9XUkdMSU5HRzlXSWhVX1RXem9TamwyX1dIRG9HejJfQUR3RWFzcUNlYTUxSVpMNER3LVE2U0taNFg?oc=5",
+   "source": "Business explainer",
+   "source_url": "https://businessexplainer.co.za",
+   "published": "2026-12-28T21:17:17+00:00",
+   "segment": "Insure",
+   "id": "0e6996ec9bb18bc6",
+   "first_seen": "2026-12-29T11:14:17.868767+00:00",
+   "category": "Partnerships & deals",
+   "sentiment": 0
   }
  ],
  "topic_items": [
@@ -12007,15 +12085,6 @@
    "id": "4e2a56464de4f1d3"
   },
   {
-   "title": "Deceased Estate Administration",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1ZzNFZGE3TVZtdHE3Ym1ENF9qb0pkbTQyaElnRElJbEdyaUxRMDRvN1dYelpEY2Z4MFZxcUtaUnJHcVlHRWJiTjhhamxYa3VMcjItZWRDR2dRYWJoUjFXNWNmR2otZ2EtdmNxVWpZUWotc28?oc=5",
-   "source": "gafneyandassociates.co.za",
-   "source_url": "https://gafneyandassociates.co.za",
-   "published": "2026-07-01T17:59:17+00:00",
-   "topic": "Estate planning",
-   "id": "910459be16733e3b"
-  },
-  {
    "title": "Wills and Estate Planning Cape Town",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YdERMWTVPcVR4dXphVTRMek11aVI4bnlicDJxVWJIMTc4X0R3R3FoVUdTNHFOTTlUR2ZHV05qLTVjRkNUSUUyUEhjbXhfLW9XTlE1djZlVjc?oc=5",
    "source": "Spence Attorneys, Notaries & Conveyancers",
@@ -12041,15 +12110,6 @@
    "published": "2026-09-02T07:00:00+00:00",
    "topic": "Estate planning",
    "id": "fa4f22b3051b1c51"
-  },
-  {
-   "title": "Islamic Inheritance Calculator South Africa: Safe Guide",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iTUFYUDRMZFc1N2F4R2FFSVZxZ2FjUjRkalhRcGhreGt5QWNDUXZYMDdJcGUtQ243bG1DRVdsZlpsc3NsTlFrS0JOOFloNVlzM2FsZzBjZW5FaXZuMDk3VFB2V3NwRmd1RTF0RmFvLTdLUE1jckd1YTRRVU4?oc=5",
-   "source": "MuslimFin",
-   "source_url": "https://muslimfin.co.za",
-   "published": "2026-07-02T07:00:00+00:00",
-   "topic": "Estate planning",
-   "id": "fc2541b57d410288"
   },
   {
    "title": "Estate planning & wills advice in Cape Town",
@@ -12338,15 +12398,6 @@
    "published": "2026-10-29T22:17:34+00:00",
    "topic": "Car insurance",
    "id": "8f28528dc0483429"
-  },
-  {
-   "title": "Comprehensive vs Third-Party Car Insurance: Which is Right for You?",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVZvNVREZk5GdkVjd0hNZlFUdk84WDREU0F1M2x1MTVvdnIxQ1pjYzUwNDJxN1pmSzZGOGZMZUlMTzFkWVBLanQ5MEYwbTZsZ2lsUlBJN2VPMFF6di1qR21pUDBzV0JNRTVNRzdoWmNtNDhHZVlWRW8xLWwzblo5dGVwdXZhSk5QQy1vckxUakx0X0sxcHdiUXBmc2piZw?oc=5",
-   "source": "Hippo.co.za",
-   "source_url": "https://www.hippo.co.za",
-   "published": "2026-07-02T07:00:00+00:00",
-   "topic": "Car insurance",
-   "id": "21d1058c67e9e3a8"
   },
   {
    "title": "Car Insurance Questions & Answers (2026 SA Guide)",
@@ -17864,6 +17915,150 @@
    "published": "2026-12-27T11:40:00+00:00",
    "topic": "Cyber insurance",
    "id": "5797ed89e3bb9490"
+  },
+  {
+   "title": "Tax-Free Investment",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvdVlRN3BhTkNQNFUwUDRZTFNyWFdWbTJKNDhyc0ZRVFh6VWlxOTMwSFVXbU0xbTJGc0lOOHl6OVE2bnltM0d0R3FpakNKQTV4eHA4ajlIXzltb3NQc3JJR2M0YVNlOThsbnVBV0VQMHM?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-23T18:45:23+00:00",
+   "topic": "Tax-free savings",
+   "id": "a19ce62c8b64b5b5"
+  },
+  {
+   "title": "Estate Planning – Wills & Trusts",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UMVdUSVBPanNybGM5QTRETWxMZGEwYU5yNHNzcjlDelR0enV2dW9lQnkwajhBVWVwRndCSncxdUVtQjN0ckdaaXRyWDBQV2lPMDQtUjFWMHYxbTNKczlfWDlZa3paOEVNTW85NDJFRmoxUQ?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-23T18:45:15+00:00",
+   "topic": "Estate planning",
+   "id": "df876305c632b8fb"
+  },
+  {
+   "title": "Build your future in financial advice",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0R3pKRmhfektVNkVVVjBZLUxLb05uVkFIUmxrU3ZwWERvdkRoUVpvNmg4R2VodDhIWGcteW1penp3T0tjY3BEcU10VGk2WDNQRzlHdWh0WQ?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-24T12:35:00+00:00",
+   "topic": "Financial advice",
+   "id": "1906cc0d71e62223"
+  },
+  {
+   "title": "Find a financial planner",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2eXg1eG5Rb1Fya1QzdWZqOFBGTVFzN2VzOUJtZGZ5V0RUREZ4cVQ5MGVWUzlCYXNQeVpRSWVXaDhmR0c0dGZZd2hoZ2xwRnhKYnp2ZWc5X1BJaTF6TVg4TnU5UVZUYXNmenBNejZCb1c5NlplYnJzWXJRTQ?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-23T18:45:22+00:00",
+   "topic": "Financial advice",
+   "id": "73595b2cdd1e3d27"
+  },
+  {
+   "title": "Jana u wara: Beware the January curse, warns financial planner",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzU3ME0zajZPWm5xbEdMV3VOREtfUGtlOTZKMlZhSExuZjlEMi05ME4xNmtHWU5vZTNFcVREbUtFUU1fLUFwQlBlRm95cDhST0Z1ejdscmwzTnVXR1VEajYzZmphSWdnYXg5ZUNPeThsWlNnWnBwTkt3Z2RWMDUzRTNJQzY4Rjk1N1NiR3A0RVpEelE4Ti1qMzVGazhYV2NQcFZpdEF0VzlzLW5CdXNLWA?oc=5",
+   "source": "Johannesburg Sunday World",
+   "source_url": "https://sundayworld.co.za",
+   "published": "2026-12-28T15:00:12+00:00",
+   "topic": "Financial advice",
+   "id": "69535ad685374f34"
+  },
+  {
+   "title": "Dual SAWS alert: 40°C heatwave and high veld fire danger hit Klein and Central Karoo",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVnRrYTg1RWRKSkVvckRZWExVdmpCYVNxY3IzYzhRR0t6eWxUWEdveGhUdEhmc290WlhGdGlwejhGUk1CVmRjLWtXRGxhMmNTMmNLcTRGek5XcERQNVV6bzdCazhFZDZwOVVlZEJzWDJKMkp5dkdpdm5udDduMDk5c0lzMWREWnpJUkZTUnU1N25maGFuSjhpV0d2ZDEzM0tCb0ZnMElxR1Q5VlE0bEJGMXpPS2RYenNocnBSQmZEZE13VXNIWXc?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-28T16:00:00+00:00",
+   "topic": "Fire risk",
+   "id": "852c36245492115e"
+  },
+  {
+   "title": "Oudtshoorn heat set to hit 40°C as veld fire danger warning remains in place",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOTgxN0lTZHYycFBjVWl3Y2VoMlpZRnJ4VHNKbTBQNHYwSFVIbEtNV3c4V3QxUk1iWUwzbmxVZ1ltS0VUMkh6LUFHbE5sUV95RWFiSVloOWhlMF9BT1pBdFI5WmxoZXkxczA2OVQ2YjdJTGRIWGxxelRITFpEYURhU0RpRU8tY2hCOU9YZ09YUjIyUlFEdDMyNGpNY2ZUR2FKU194SHJsRHdzOUt0ZjVZbE1jRnpKRU5sWE9Ycg?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-28T14:02:22+00:00",
+   "topic": "Fire risk",
+   "id": "cee92ea2e073bed0"
+  },
+  {
+   "title": "Strong winds push Koue Bokkeveld wildfire towards farms",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODlBQWJyN1JkQnZVVnJrSGZ1eURYZE91cTY3aWotTW1QY2REWVo4Z0xEYnluWldibWFOQmt0UmNqRGs3Q1piUW1hcmVDUzgzbERlQnZoa0xSZ3lBV25Id2NvNXh6eFNnMk1XTHZySDY1U0w3Zm1QNnNQaFVWcXlmVUw4WVRnVlgxQWZvMWVYYVJoblVjUGVHbGxJeUxZdHdObUE?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-29T09:09:38+00:00",
+   "topic": "Fire risk",
+   "id": "a093a2d3061c6f6c"
+  },
+  {
+   "title": "George Municipality bans fireworks with R1 000 fine - LNN - Network News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSUt2QzZtVnpGRHkwSUVyMlp3V0ltSlYtak5rS1NhaGh1SG5tUTRxRURYMmg1R29uWEJucGZfaWhaeG5jR1VXbXk0NGpCVl9XQmg4M3RhblV5VGdtVDhjTkliZmxNWGhfWnhvUGxZSFhSWGNrVGV1UjZmWWhxb1ZhQjFCLTBhSnAzamFqSkVJOVBJOTdWOFdWSEQ0Ym54a2VQZWZGSGJB?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2026-12-29T07:05:04+00:00",
+   "topic": "Fire risk",
+   "id": "6703bf797481bf96"
+  },
+  {
+   "title": "Du Noon fire leaves families homeless, four injured and 200 structures affected",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWptb0NzbzVLN3RqQXN4T0RvNjk0YkVoT2FFS0l1U29vbkl0MVhMLWVfY0tPUjVWeFBlSjVlR3N1MHFiY0ItR2RRX3FDa19SVjYyeFl1SW1jOUNzZTRfb1BBQmhiNDZfdFF6UlBzcHdOcGJpSjN3VGxaWTdzanJhYlBUZVQ5QkJSLUdjVzJfcFFvS1ZPRTVHM2pHNENMY0lQSmJVeUZCSzg0Q0JHV2NIODA1Mk1iVzYxczZ3?oc=5",
+   "source": "Cape Argus",
+   "source_url": "https://capeargus.co.za",
+   "published": "2026-12-26T15:14:05+00:00",
+   "topic": "Fire risk",
+   "id": "85c909b1feccaf09"
+  },
+  {
+   "title": "City warns of extreme heat and increased fire risk on Christmas Day",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVVyZGpheGN6dnA2YkdSMlZIM3gyVEtySHlCRkJGeHlRTkJmN042VlhMY05LTnVyZHVxMUdqaTFCS2d4WFNaUl81SVItSTJQSVg2cnN1QWdZTDdGWGpCQWpxODN6ZGt0X0pDeWtob2NuTkZCdVNRYzJuU3doaFFUWFpoZkxRNUd5ZUVXQThweUw0T25Gc0EzTmdoNnV5dHM3akk1aU5YRVVxYUZIUnl3VA?oc=5",
+   "source": "Southern Mail",
+   "source_url": "https://southernmail.co.za",
+   "published": "2026-12-24T06:30:00+00:00",
+   "topic": "Fire risk",
+   "id": "1ffbc3ae526329cd"
+  },
+  {
+   "title": "Home Insurance & Home Contents Cover – Old Mutual Insure",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44akktb2hvbGFjcmNOSTNoRGJ3M25RT3FiYWVIcUJXR05xdDdSYnY5YWhjOTNndUJBWjRiMldDMldMbTJ5S2tGVTgyRFRyb0tNR2FEcGxrS21RbVFhSzVnQTROS09wRThXeENjRw?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-23T18:30:34+00:00",
+   "topic": "Home insurance",
+   "id": "fb34c5d712b582a9"
+  },
+  {
+   "title": "Kruger National Park storm damage: Which camps can you still visit?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSzR6SGdlbXVzcVUxS0c5Y19MbDBrNG43Nl9nYktMdEpETkM0aUF5cm5tQjYtbXkyRjhTVVNld0E4S3NZa08xeFRKNkpxb2ZKUVNSZ3lYNF8yc25UT2w3WGR0OVZXZzdvaXN2Tk5DMDM1S0VodldHREtaUHhmT1NyS3M0eXVCZ1VKOWpTSjQxSE1ZakF6NjRVTXBFVE9EVTVIaWdMT25NTkRYS1diRFlLbjB4NWc?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-29T08:03:00+00:00",
+   "topic": "Climate and flood risk",
+   "id": "ca2c1c5de7e45354"
+  },
+  {
+   "title": "Kruger National Park storm damage: Which camps can you still visit?",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWWd2YUFGLUZ2S1pyM2llVGEtWDNvNE94Y2d0bU5lMGxQdGJOSURKdTVPUVpCQ3AwWDN4dEZZR2xvZzQyMHdZZlpnVEhpcFZvbTVjNHlNZm1teGlteHBtRlNaRWJGWUNraWhYWnpRaHZ6U1pMZXJhNWpsNUNpV25kUEk2WjJmTmNWbl9VbHppV3liem9BVzdfOEJxc05neEdzR2lDajhmNjl3WGVhN2c?oc=5",
+   "source": "The South African Star",
+   "source_url": "https://thestar.co.za",
+   "published": "2026-12-29T08:22:43+00:00",
+   "topic": "Climate and flood risk",
+   "id": "5e16b798f2059841"
+  },
+  {
+   "title": "Help us rebuild from storm damage",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fZm90ZWlTcjhwVzkzYjhmY0RRTmJfYzJtT1dYM01ncVdZU2VJcklLZTR5aTc2Smp0WG04dzVsbmxMaUpxQ1psOFI0MFpkMmZZWFU4RkNhT0pwejhxQ1hRdUt4WUNaQklFLXZ5aDFPODU3dXBBRnlqLW5UUQ?oc=5",
+   "source": "BackaBuddy",
+   "source_url": "https://www.backabuddy.co.za",
+   "published": "2026-12-28T08:22:59+00:00",
+   "topic": "Climate and flood risk",
+   "id": "dcb1ff57582ca834"
+  },
+  {
+   "title": "European supermarkets face cyber threats as hackers take control of intelligent freezers, leading to food spoilage",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMk11OVNDNTUxRWZXbmpkTWoxTWsxUW5wUkJub2VsMEdPSHg4dm5kakNqbDBKMGtCbThQWndhSGQweTR5SEJINDNwblVPSXRzR1VCcUlTc1RKR0tMRExKN2RtWGxvQVI2c0dfblVNMl9nMGk1TnFTQ1ljTHpDRnpPSnBSLVU2SFlZc3lTSnNYSnVMX243OE9EaV95cEpWVDJCYlJqNXNlWnlURWdFSUdEWmViZlRIQzdaZXFUaHVoTFBIdXVJMHFVeGpJX01RTnVHX25OSlZrWlhIR0t1UmlJTklIcUZSMEd0MHc?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-29T06:00:00+00:00",
+   "topic": "Cyber insurance",
+   "id": "d1e94d2a4b8ef71d"
   }
  ]
 }
