@@ -11739,6 +11739,58 @@
    "first_seen": "2026-12-29T11:14:17.868767+00:00",
    "category": "Partnerships & deals",
    "sentiment": 0
+  },
+  {
+   "brand": "Discovery",
+   "title": "Discovery Bank fraud warning",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ25TZWFDcXlFWEU2UXlpM20tbEVveVJKcmJqNnZRTmdGQV9nMVZCR2wyaUV6Y3FMOVM0dzZ3U0d4S1o3SW4xM2ZoWGMyWjR1eG5haC10ZGUyeGtkbVlXWEJXR2doZnpRWmZZeEFzcjB3alVFb1BWbU9Yc2JEcWpwc01PYVA?oc=5",
+   "source": "BusinessTech",
+   "source_url": "https://businesstech.co.za",
+   "published": "2026-12-30T05:04:50+00:00",
+   "segment": "Wealth",
+   "id": "b9ace9acf8423ce9",
+   "first_seen": "2026-12-30T10:53:33.181398+00:00",
+   "category": "Product & launches",
+   "sentiment": -1
+  },
+  {
+   "brand": "Discovery",
+   "title": "Discovery Bank fraud warning, and Elon Musk wants to build a city on the moon",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR2NwZnVXRlZxQXNzOEQxRWl3UXRaNGpwbDVpTmlOQ1RBbkZpTHA4MGIxM3lqS3B5VVhWX3R0azl4aDFPN0pfUFNyNHZrSUw3UWtwTV92c2NXM2RqOEJ4X2s1ZmVGMEFCcmNLODUyOWg4LU9sTXNQbXhCejV3Ym1ucExlZHlnRDMyYWsxbkQ0Q2FEU19ZODlzbGdYaUc0SXRYeW9fYXFlczVXY0dEeXJsam5UNlRONnE2dnozRmlEaERjTGZLMEJz?oc=5",
+   "source": "MyBroadband",
+   "source_url": "https://mybroadband.co.za",
+   "published": "2026-12-30T06:11:54+00:00",
+   "segment": "Wealth",
+   "id": "7bd587a76a74c8b0",
+   "first_seen": "2026-12-30T10:53:33.181398+00:00",
+   "category": "Product & launches",
+   "sentiment": -1
+  },
+  {
+   "brand": "Old Mutual",
+   "title": "The South African billionaire who started out selling dog food and now lives in Israel as a philanthropist",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNWItRXdnNHJTVTNUUV8zaHc1Q3NGZmZXdnV1b0xVZzk2REJHR0ZaS19VZjlLSm0zOERnQ1FqX3FoUFFJOEFIZUxxTFJtM3dtb0R5eEdQRnJ3ekNHTnJ4ZjJmd2FUTXZmd1JfejdHWU55X1hhczBSSmEwbGdrNms4LU9KLUY5c2d5OXROTFd2NUZScmM0WWlzUWFuZW0zQXRiZmUtQl9yT0NLdWYwU0lLMU40SWdnWHhvdXplaXZ3a2RyR3BXeVRtRzRTX3k3My1udGh3RFQ1VXVFOTFpcXZyRFVB?oc=5",
+   "source": "newsday.co.za",
+   "source_url": "https://newsday.co.za",
+   "published": "2026-12-29T16:21:51+00:00",
+   "segment": "Wealth",
+   "id": "2c23ef522be4200c",
+   "first_seen": "2026-12-30T10:53:33.181398+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "PSG Wealth",
+   "title": "Stop making financial resolutions – start making financial decisions",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVZHS3BGbm13QlBLQlRwVkFuUkVwWXhuLV9wUU9qaEpBUTFMMk9FQkp4LUR1ekVaQTRsOGM5dGdESnNWNnE1WGJSNnM5cmd6UzR3UW5SYm1QSHh2aTAxVkRtTXE0T1NDbVBFVWd0d1NiZmFqZVVMS3pwejJIYm1tM196VEk0SENHMXhmMjZtR0VZS0MzczVqSy1sSnMxcmRtMVkzYlNGSVJhZG5GWXhpa2FWLXYzS2hKQWc?oc=5",
+   "source": "Moneyweb",
+   "source_url": "https://www.moneyweb.co.za",
+   "published": "2026-12-30T02:00:10+00:00",
+   "segment": "Wealth",
+   "id": "c65b0602603be191",
+   "first_seen": "2026-12-30T10:53:33.181398+00:00",
+   "category": "Other coverage",
+   "sentiment": 1
   }
  ],
  "topic_items": [
@@ -12479,15 +12531,6 @@
    "published": "2026-11-17T23:05:58+00:00",
    "topic": "Cyber insurance",
    "id": "60f1096367b5c102"
-  },
-  {
-   "title": "South Africa: AI and cyber insurance: A market in transition",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZWRyUkEtQWRpZTdDN2dXbDZPUnQ0UmxpWlNMUm5yX3pzczQyOUt5SmF6enczZUIzdm5iUUNlQURBTkhTMFdrZ0p1Uzh0VHRNYjVrR19XSmNKaXZ0VF9YYmdRNlU5Y1B5QnBuOWpZSWtkZmtpWS1VaUhNMXFyaGJHc2FEQldDRmV0ODk0?oc=5",
-   "source": "EBNet.co.za",
-   "source_url": "https://www.ebnet.co.za",
-   "published": "2026-07-03T07:00:00+00:00",
-   "topic": "Cyber insurance",
-   "id": "205e0b8d6a0f2197"
   },
   {
    "title": "Retirement funds cannot outsource accountability for cyber risk",
@@ -18059,6 +18102,105 @@
    "published": "2026-12-29T06:00:00+00:00",
    "topic": "Cyber insurance",
    "id": "d1e94d2a4b8ef71d"
+  },
+  {
+   "title": "BREAKING NEWS: Proteas all-rounder Marco Jansen announces shock retirement from the IPL",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0VyNTM4OU4zX2pGWS1UQkw0dlFlSFhGdXREWk1JM0lnVmx1Z1Q2T3hiU2I0MW95UnYwc09RNWhNOG80b203NXRFNldETVZVZXlId0JFM2dOM0pCcFVlaEc3V2FTZ2tRVzRSa2JRbS13aVVxQnMwWmxXdnUyWklKbDY2QjRVX3JQLTNtcnhUOVRfUnRBb1JtRWxTNUdBU04yTU1IM1BDNXNLZWZIeWFQOFZySFBDSWpya2NQaUt3aWFQMGs5VXRLdWNmM1ZRQjJoQzhvQg?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-28T08:00:00+00:00",
+   "topic": "Retirement",
+   "id": "70770fb3c8bfef44"
+  },
+  {
+   "title": "Estate Planning – Wills & Trusts",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4V0ZyR1FVSFdaSmNZYTZYUGFFdjJ5RzJsdnBremlicmExbHVMYmFkVkdzckpBNF9halFTZU0zbi1jRDZheE1MSjlPZ3NYdGw0alphSndNSWlfSTVQdXNHNENEZHg2aWh2M25GaUpR?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://oldmutual.co.za",
+   "published": "2026-12-29T15:50:00+00:00",
+   "topic": "Estate planning",
+   "id": "cf4b51b2cdb1d8fc"
+  },
+  {
+   "title": "Fire crews respond to veld fire near Stanford water treatment works",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQamxyRGtidno5QmFPTGZTRmZnWnVTbW1zVE4tWFU5SUkzT3dLVjFOWDZ5c0NoRkticHJjb1VqVkxqQnl2YW5qT2RLTk1NcFNVRUZBdXhKbG1SZ0tGOTVJQl9SZndjMDVtSVRXejJHZFNjM1R1b2tBaXFJYWxVRU9PYmlRZXA0NnhETGxtMG9Jc1doREx1cF9OOVJRX2t3bVc4QUVGZU1tcVNtX01DZ21iZUtFNW5BdnM?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-29T14:15:00+00:00",
+   "topic": "Fire risk",
+   "id": "cc5ef1e8acf1ca47"
+  },
+  {
+   "title": "Langa, Du Noon residents rebuild homes after devastating fires",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWdnU0piVjh0YUctbjJaQVV5T3NHUXlNRzktb2NGdk1ITFJhbjBEOTAtNzdKZ3ZMOTdVcGplb09xTXJadUVFVUQxQ3I5VVVfdGVTb2dMekRFVmZLQmZWLUotaktESTVkS3JfN3RaOVg1UkZ5RGNLVVRNaHFGVk01VTlmdWNueDZSTExnQTZrdEQxX0pyODBtUURpYTM?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-28T18:39:26+00:00",
+   "topic": "Fire risk",
+   "id": "4580f5fd0e20ac23"
+  },
+  {
+   "title": "Koue Bokkeveld wildfire contained in Cape Winelands as West Coast flare-up monitored",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb09VejJYTER0ZDhEc3E5ZU8zaENvNzAyV0FicG9HeGYwRDl3c05maFpXUmZ1TldXZ0hUbEVKYUYyNzJjbVkxYXU3T2NIUGJMeDNlY2M2Tm5qZWdUSk56U0lfN01leE01YlhiMF9oektCRm85dmNjVUZJQ1FubU9sb0dZMnBUXy1yYWVnSkxWTFhTclhEODdvME84blRMSWctWFhGNWlDdHdnbTJXVFJkZnZQRnFrQnYzY0txcy1xcjdteFRtT3J1eQ?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-29T19:00:00+00:00",
+   "topic": "Fire risk",
+   "id": "a7523c47257c6d48"
+  },
+  {
+   "title": "George residents face R1 000 fines for setting off fireworks",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHo0bU0xaWZPYTEwV1A3MXlxR2o3ZWVraU5VYl9UaXIwRmhDLTN5X3dweTFKcFZqblNwN0FWQ2ZmQmVURTB1TFBheFZ5QXVERDFmRlJKYmFKdWhBTVdlbVRmY3lTdG1qclV6SkdRUUVKaHV3R2xaOERJU2FkVHFhVVlKR1pjR1dCWjBXU2RNUGtZeVFWNWJjcDU0bVVrLWhiSXNIel9iS3U?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-30T07:00:00+00:00",
+   "topic": "Fire risk",
+   "id": "49f2e1cdff4932e0"
+  },
+  {
+   "title": "Fire crews respond to veld fire near Stanford water treatment works",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVHlzd1pfWHlQT29LaW0xRUZHMjlYLXl0M3FUVGM2RzJzZndOV1EzN1NCVE1LSkpCamt4V3B4LXNROWdmR2tmUkc4akZSSUlzMkFzQ3RrajhfbUlvb0wyM0JCcmZDekVMWHdNUDZvV0hkcm1ESk51ZHZlWmhOZ0NYYS1tbXdWQ3B4NGljWjlCdUo5RXloVV9aelE4dDhPVDVPcTdTWkVtZUViMjFQOFI2N0FMYy1xZllkVVJRXzdlR3ZucF8wZk5kMnNPMEFqMlk?oc=5",
+   "source": "Daily Voice",
+   "source_url": "https://dailyvoice.co.za",
+   "published": "2026-12-29T14:22:23+00:00",
+   "topic": "Fire risk",
+   "id": "418438639375a012"
+  },
+  {
+   "title": "Simelane to inspect fire damage in Joe Slovo and Du Noon",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUjQ0T1dyVUFJRU1jU1hXWXFqdV82R2dUREw2dFg0dkhmQUM2bnFhMHFyY0pJelg1eEo0RVg1VURFYlJFY2dnVUZ6U0ZZMDUwYzRmVDR0cGM1cUxjUFlQZnp4QngtWWFPNFBsR2VsVl84VmdVY0E5UUViZ2xsWWJIWERrcW9xa3RUaGI0NGxscXFmNGdvcldsNXhPTQ?oc=5",
+   "source": "Inside Metros",
+   "source_url": "https://insidemetros.co.za",
+   "published": "2026-12-24T12:13:48+00:00",
+   "topic": "Fire risk",
+   "id": "a0673cc73dfc074c"
+  },
+  {
+   "title": "Ekurhuleni requires a permit for festive season fireworks",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRGpsNTVxcTRCYkFKQWNISURicGNjU3lLaGFqSXFLcERMaGc4YnYwTUNnNzZNcy1adUM2ZFo4a3kyVEszYmFhU1gySDhOZnRfaU5pTmpYbzVIcmRsaU9pdzJtUlhnQjMzTlpIZnRFYVJPb2V0azNWR2lhenlxVmFZSVpWWFJIWnJYU2ZhcFgtTVJZdlNGc3J3V1ZhN1k?oc=5",
+   "source": "Inside Metros",
+   "source_url": "https://insidemetros.co.za",
+   "published": "2026-12-30T06:00:00+00:00",
+   "topic": "Fire risk",
+   "id": "8db6dafbf794f6cc"
+  },
+  {
+   "title": "Cyber risk board reporting",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Sc2FlN2dXelMtNnJGeUFPdm4tMEpHVHNRSk9yeE5UWTRlN3dPRDVGdFc4SkMzd091cHdwS0JBWGt3ejlibE1JS1gyNU1iZ0tSUFZMdzRVUmhtYkJQ?oc=5",
+   "source": "usta.co.za",
+   "source_url": "https://www.usta.co.za",
+   "published": "2026-12-29T07:39:55+00:00",
+   "topic": "Cyber insurance",
+   "id": "3c96a0a209cf9034"
+  },
+  {
+   "title": "Cyber Security Awareness Training",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KODI5MmRfYzhvOEZHZ3BLbW93VEVMOGhMUDNNNEQzYld2ZkZ5MkJLZVFRcW1pb1BfZVFhQ0x1dlQxUTE4dGl6ak5SVmZHSDRMV3BxNi1JdkZwQXdtVFdhai1fMjJ5eVNEZ2M4?oc=5",
+   "source": "LockDown IT",
+   "source_url": "https://lockdownit.co.za",
+   "published": "2026-09-05T22:28:43+00:00",
+   "topic": "Cyber insurance",
+   "id": "1c14cb2bd66cbda3"
   }
  ]
 }
