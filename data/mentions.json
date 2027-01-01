@@ -11882,6 +11882,45 @@
    "first_seen": "2026-12-31T11:11:40.224010+00:00",
    "category": "Awards & recognition",
    "sentiment": 1
+  },
+  {
+   "brand": "Investec",
+   "title": "South African rand ends year on sour note with worst annual loss in five years",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2lveEl1Q0thdWJ2TzFDSTV4VlJUbEZhTExqcGZ5V3FQdVlfckZOYmZodklvUGZLZXR5dWw4S3JhSXk1NjQwZHZ0ZzB2MzROZmhSZDdZV0VScEJKdXhRU2g5RlNfOTV4TDFkTU5NV1Ffcm9HLVN6Y1F4bFhzQ2ktSGFCazJ3U1BacGRsVVZBMnp4bnNqdWJmbERnVHNoY29JT1NQdFBnSGZJOEFTdS1tSjE5Sk0tZkZ0RVZQQTl3?oc=5",
+   "source": "Reuters",
+   "source_url": "https://www.reuters.com",
+   "published": "2026-12-31T11:42:12+00:00",
+   "segment": "Wealth",
+   "id": "d72c7cb3aff9b4c7",
+   "first_seen": "2027-01-01T11:18:37.989816+00:00",
+   "category": "Results & financials",
+   "sentiment": -1
+  },
+  {
+   "brand": "Investec",
+   "title": "Thousands of jobs at risk as South Africa loses US AGOA duty-free access on 1 January",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMC1lZ2QtUzVRQVpRQ1dBNFFpeHY4bEE0YkVDTXNWSFFrMWd5ckNMX3FvcG1waEQ0em1NWjFJVUVLQ3Y3ZmZSR0J4cHlJd0lMVllzanJaYkRMbEhoVlJWOFNqdnJ0UHpLYTBUUHl4ZlM2TDF6elRBR1cwdFRuNjFiRjJ4aE1UWUF6dGhTTU5mQTJkZDljek8xMGFGaVFxSE11dFhPQ3FqX2phb1Mxb2NDajNXQnFrNFJuektxczNuMHhlRTdlU2s5aTNR?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-31T09:00:00+00:00",
+   "segment": "Wealth",
+   "id": "f58d82ebe2823bf4",
+   "first_seen": "2027-01-01T11:18:37.989816+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
+  },
+  {
+   "brand": "Sanlam",
+   "title": "Former senior cop jailed for seven years after stealing over R1.2 million from SAPS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVDVIQXdlQUNTZU4yVXlmUWFlQnNVU3VMc2hjbno5dEhFNXdaVHZxVG4zOUI3eDBPcGlIOGxNNG9EelRVNThTSndWRW8zT0RyQVNTZ3hHYS1ISktqRGJxdFJweDd2MmdvOEpHNXdLVy0wNFVIbGZMV2pVTmRiV0J0Y3phbVZNYmtRdDlFOEFkY2dIWnBTSHY4WlI3WHRZdW0yYy0wbWNOUUpPTnF6azNOeldYckFIbnBsREJLeDVMUnRUNkFDdkxHMHZRTDViNWc?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2027-01-01T05:36:18+00:00",
+   "segment": "Wealth",
+   "id": "c18bc22d2353c07b",
+   "first_seen": "2027-01-01T11:18:37.989816+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
   }
  ],
  "topic_items": [
@@ -18391,6 +18430,114 @@
    "published": "2026-12-30T12:00:29+00:00",
    "topic": "Cyber insurance",
    "id": "0b589adf834129d8"
+  },
+  {
+   "title": "Smith says retirement rumours 'all news to him'",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcW9naFhkMkFxMXliMVFONktZZlVucWRWYjkwSTk4UHhhTjd2Z3ZhUUN1Y3VlRVZ0YllXRURPT3V4ZEFYZ2V3MUlJcElhLWV6bjVYYWE4d3o5QjlIV1BJa1c4eTlGb3h1djhCNnhaMXpMMl8wbmtiYUhqOXA5WHNqTDFWRzcyOW5OWlJ0c1F4RXhwbTQ?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-30T07:19:00+00:00",
+   "topic": "Retirement",
+   "id": "a573ebd358954fc9"
+  },
+  {
+   "title": "Retirement nears for dedicated Umkomaas cop",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkNOckQ1RlN1c1ZfdWM5MU95RndkaEdRN0ptcVZybUhTVkNTY1U3Y0hYd2VhTUZPN2JGRmhLV2FONnBYdExnX2Z5a2ZGNEtkd2RETVIwZnNoNDFjci1ZSEFJS05pX2pqRUVweWd0bVdpUjNsQjJoZWpwUEtFanZaQVNXOEQ4bDRFQnlrdVhFR0Q5eEc4d0RMeUhpaVdxMlc3S3JxVm9DWmNQWHdjNnhoQy1yaUdZYldmMnJ1YURlNl9hbHNa?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2026-12-27T05:43:06+00:00",
+   "topic": "Retirement",
+   "id": "1c31cffdf3339fb7"
+  },
+  {
+   "title": "Offshore investment and beneficiaries",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW1VVWZPQktjemYzYjBObXZCeXJRdTZMeFlaUjVtYzJjY3NoNkdaYjdjcXRibWxsRks4WG93VFdscXBNMWFMNEEySm1EV0gzSTgxVnVONjk4ZXVkWUJJS09LaGlIOWV4VUdiQWZoMjJWcjd2VlVHZ0FaVkl1NmU3dFY5MDJSTVBqUmt3QUFrOUNkTWc?oc=5",
+   "source": "Moneyweb",
+   "source_url": "https://www.moneyweb.co.za",
+   "published": "2026-09-03T07:00:00+00:00",
+   "topic": "Offshore investing",
+   "id": "d612956315dafa04"
+  },
+  {
+   "title": "What is estate planning and how does it work?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmpxVlJtSndIWWF6WHRiX2wtWmpRSlBqTktNeUpOWkZNVVJISW1QUXBoQ005MFNDcVpIMlpaRFlMYmVtMkZTbDZ2OUJrYWVxN0lFQkJWWnhHdzc2UUpnM3B6Zy03bFBOTXZJN0xVWEJuRjhvWTdnQ2RLcHFFalN6bXdBdzItdlNqS1dfRHA1VzBLZGR0Z3p4djJiMk1Wdw?oc=5",
+   "source": "Momentum",
+   "source_url": "https://www.momentum.co.za",
+   "published": "2026-07-30T15:13:47+00:00",
+   "topic": "Estate planning",
+   "id": "711f16bf6cf4cd00"
+  },
+  {
+   "title": "FNB adviser debarred after making R260,000 commission while client lost R500,000 over bad advice",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeENRTFlSa0dvSFVNMGxiOURSWHVnLWZHbkljR19Wemt0dmVtN0ttUC1RQ3Rnbk9WV0ZZTFpkV2V5ZmlkZG9Ic1RqYUYwWWVjdnRucjRDNHJPRHJaQkx5ZUk3TUY0QjM4eENDOVNaOEx5VHJhZVAzbHp5cVlGbUdSQlFUYWxveThjdG9tTjhVWkprbjhzUUJVaXd3Z3FDZjIxU21MSUswYnd2bTFzaTNHdVhNSkg3aGpLLVFxbm54clZNWjhDcHk4QXZVVmc0TFotRGY0VzJaWWZmdmtLOERr?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2027-01-01T06:34:53+00:00",
+   "topic": "Financial advice",
+   "id": "bef7d56b4f744349"
+  },
+  {
+   "title": "Financial Advisor (Cape Town, Durban) - Job with Careerline Recruitment in",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDRGVWxmLUdJdktjRDE2ZldETzdCOGtGb0xhV04tc1FWbTgteWkzQ29zWmp5ZGJHR1EwTEVCVVd3MjA5aUREUGloTVlVeXlRcE81ZUlidXpjUmN3RlplZjhnQ3NmdC00X2xFQXo4dHAwdmkwTnhLYzl2TmQxYzdBMV9tR28yQzV1QW80b2tOZE1XV2ljbThqMTVteElfeUZPOC1ZTjhIdS1pNFE?oc=5",
+   "source": "Pnet.co.za",
+   "source_url": "https://www.pnet.co.za",
+   "published": "2026-09-25T08:09:11+00:00",
+   "topic": "Financial advice",
+   "id": "ca4e6eee56cf23ba"
+  },
+  {
+   "title": "Veld fire spreads to Arniston, destroying homes amid strong winds",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDI5T2pxU0ZtWmFCc1NWOXQtVVBaMFc0SkRuMXNRZllNLXc3bEpzSFpHcUpKRWpyWVZhOS1PT2tYczQ4c2FfQ1JuQ0hQQzN3WTNIbnJfczUzUFJNVnUyb2x6b2FtUWFweWZwNnYyQ1AtMHpMSFAxRzJuVnprd3NaTFllaDRCWldmLXVNRWdpY0gxTnkweDlqRERLc3I1NTREbFpLbUp0M3Fha2xl?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2027-01-01T06:52:23+00:00",
+   "topic": "Fire risk",
+   "id": "8b3e2c5bb6da4a2d"
+  },
+  {
+   "title": "Minister threatens to reject Cape Town housing plans after Langa fire",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcTFZSWE3LVh1dTF6MjRQaVR4ZmNFQmtPYmdiU3dUZGIxcmlfVm5qVlZEZkViNFBVTHNHX0VEa0toWHNSa09sd3ZERHNndU8taVhxMWJGVV9qdUxtakpOSi1FdVpCVVBRY3NfLWkyNV8wUUlvZERCTlJmcFJEbE5ZXy1JanNOZ2lPR3NhZWFpZ2h4SnRLZGxYY2VzMjZHbjI5ZjYwMjNGS1BxN1liNXY3Y2NR?oc=5",
+   "source": "Sowetan",
+   "source_url": "https://www.sowetan.co.za",
+   "published": "2026-12-31T11:18:34+00:00",
+   "topic": "Fire risk",
+   "id": "bc415e51d0b78364"
+  },
+  {
+   "title": "Fire crews respond to veld fire near Stanford water treatment works",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZkRDYzBWSXhrZEQyenBOeTJVak0yQmpHWFdmdk5ZUXk0UjdXTi1MYV9OQXctRlZoNzk1NDNSVkVSS0pJX1lKWDdVa1F5V21kUFJNRXY5MlpLQ1ZHQ2cxX1ZjOEd1cHVLOFR1S0Fidi1McmNkWmZWMW0xa3U5bjVHMVpVOHJPYV9GNmEzX244Z2xGX0NGRjFjcG93cGQxajhhZlpRZmVIa0JERmtIc3ZENjR2cjQwN0xQUzdFNHF6dElNZGJWcEE?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2026-12-29T14:15:00+00:00",
+   "topic": "Fire risk",
+   "id": "9ad6459ea324160c"
+  },
+  {
+   "title": "ALLSURE HOME INSURANCE",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44akktb2hvbGFjcmNOSTNoRGJ3M25RT3FiYWVIcUJXR05xdDdSYnY5YWhjOTNndUJBWjRiMldDMldMbTJ5S2tGVTgyRFRyb0tNR2FEcGxrS21RbVFhSzVnQTROS09wRThXeENjRw?oc=5",
+   "source": "Old Mutual",
+   "source_url": "https://www.oldmutual.co.za",
+   "published": "2026-12-23T18:30:34+00:00",
+   "topic": "Home insurance",
+   "id": "7d48e308af8e25be"
+  },
+  {
+   "title": "Climate Risk and Vulnerability Assessment Course",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHhUYU1Lbm52cjB3Rk9QUXQ3c1FZZF9PT1JtMzR5RUZjLTJHaXdYQlFuVXhOSFlSNUpmdElROWQ0c0JPR21CMWN1dWw1dGtXSXVfam9OQ3g2T2JSQXBTdXdLd3ZlNDFzaHBmYWdMUzlweXFGV05kZzJpVFpJX0piZ3I1M0d6cnNOXzBoUm42RUhKcW5HRjJRNg?oc=5",
+   "source": "afriskora.co.za",
+   "source_url": "https://afriskora.co.za",
+   "published": "2026-10-23T12:08:10+00:00",
+   "topic": "Climate and flood risk",
+   "id": "2706e1120f4964e3"
+  },
+  {
+   "title": "Rand Water says cyber attacks are a bigger risk than non-payment",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObDBOU0ZZUU80Q3RzYjNLZlFfajk0bldIQ3E4RTZ0dnQ4dExhQ3l0RVRkM0pZN2RRSFF1RWhKSE5LWHVnM20wNm5iQW51b2lkV3VTZWQzbDNfcnhYemtvYkpRalRhbXg4eFRsTkduOExGWVFVOWJvdUdITUxTejdkR3BSandkVWZSdS1vWkhmcmRnNnZMRVAwaHJBdy1nQXpQV2JCbjV3ZzJqTmJxU2V5Sw?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2027-01-01T10:11:40+00:00",
+   "topic": "Cyber insurance",
+   "id": "cd19a77dd8acb298"
   }
  ]
 }
