@@ -11921,6 +11921,19 @@
    "first_seen": "2027-01-01T11:18:37.989816+00:00",
    "category": "Other coverage",
    "sentiment": 0
+  },
+  {
+   "brand": "Allan Gray",
+   "title": "Funding for entrepreneurs: three calls open in January",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNczdYbEhqWnNFb24zT1RFbnQ2OG4xdGF3anRaaDE0NmhQQmRsUFhDaWtTNXk5NFR1MEVfb1hReGpxUjZzYXFmZFRoMFQ2blRNTVpmZEFBSXF5blJEYzIxSGRXQVhTM2hPN0FzOEFFckI3RWl3MDBzV0Q1RHhKS2tCbWtCdHIyd3htU1BaTDBuSGpyaDYwQ3JzdHo3aTBqU3FXYVItVGhYblhCcVZjMUk5WExyRHZockFVU0YtQ1JGVjhlYWF4NFJ1V3lHTnRYb0ZxRk5xeGFGRQ?oc=5",
+   "source": "businessnewssouthafrica.co.za",
+   "source_url": "https://businessnewssouthafrica.co.za",
+   "published": "2027-01-02T08:30:00+00:00",
+   "segment": "Wealth",
+   "id": "2cefce2d6e4d4004",
+   "first_seen": "2027-01-02T10:32:08.261027+00:00",
+   "category": "Other coverage",
+   "sentiment": 0
   }
  ],
  "topic_items": [
@@ -18538,6 +18551,141 @@
    "published": "2027-01-01T10:11:40+00:00",
    "topic": "Cyber insurance",
    "id": "cd19a77dd8acb298"
+  },
+  {
+   "title": "South Africa's retirement crisis leaves millions without a financial safety net",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXU4bkVzbW5RTklwdVZ0Mk4tYWZSOTZTODhKR0FKZmlaVEhxQTk3TU1PQXotX041cEV6MzNjeHFwQUZUb1phODVOTHZTeFlYeG9SX282QUIyc2FGdUVmZnMtWktEbWJWZFlUZUtZRGY1ZXcxZGVGNFZRZlI5VG9EZ3ZMaGdmdUNrYWRFWkxUeTQ1WUJSM2pLSm8xTlpmMDROZlNUZEpKY1ZXd3VSYnRhYXNHc2ZuSVA3?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2027-01-01T16:00:00+00:00",
+   "topic": "Retirement",
+   "id": "7d61ab89b63aa531"
+  },
+  {
+   "title": "Millions of South Africans face retirement without financial safety net",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVBFUEZrNHdLdm84RnB2S1duQ0lfdDVhTHpLbVFaVFBaVXEwZEl2OXY1MkVYd1BxNXp3ekF6NHJmVFVqb29vcGpjOHV4WG8yeGtMNkdtVFkyQzdlZlJiZkpKdmJERGJrZU9FRk5yQzUtTGF5ZlZkY0pFVWdyVUE2dWlOYVFhVWFsN084VFlqMEFrdkRub2lIeG9SRXZJVVhCNXVnbEFDSHF6LWJ6RVJFTEVxX3RPT1U?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2027-01-02T06:00:00+00:00",
+   "topic": "Retirement",
+   "id": "e673e17ca600ad1e"
+  },
+  {
+   "title": "Retired electrician turns Bonteheuwel home into neighbourhood’s Christmas delight",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa3BudnhCcnhBc3FVd3NMYUhRNVlWSjJDU0lSMExjNDVvaEpyR280U2x1alNacm56TWF4RGMtelp2ai1LQW1TTEFYUjlfalhpNWtvX3JUakl1Y09RRkdpVUtsU1JMS3llRnBXNzdjX1p1T011eVNRaU5FRWpKVkcwTlI5NG1mRGVRS3hscDgzbmZpbnMyYnZNbzJvUVA2VFhJSjhQQ3gzQktKZzRpTF9pYThySjcyaDJuZWUtTXJqYUh5XzJHa05ZVEcwNVM5cDhM?oc=5",
+   "source": "News24",
+   "source_url": "https://www.news24.com",
+   "published": "2027-01-02T02:00:00+00:00",
+   "topic": "Retirement",
+   "id": "09e5f7eb84c669ab"
+  },
+  {
+   "title": "One South African is leaving R1 million to a horse in their will",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2ZacDlLNzgzUVNYcTVHc2F3bGVOMmoxNXl4eVBGQ1dVSTVRWFFSYjhyNXpYOVk5Yk5yQTgyR0U2Y2xZT2FnZGNDenRKVlh0b1lfNENkcWlraGNlUGI5M3E5Y2xnaGltRHpjejUzelcwWDNNSWR4aUJQbDhiZkxKblBsWGRRaDdoa0FQalRtR1hfWjE3WnZ3OVRscHlaNzMwUldkSS0zZ0gxUQ?oc=5",
+   "source": "Daily Investor",
+   "source_url": "https://dailyinvestor.com",
+   "published": "2027-01-01T12:30:00+00:00",
+   "topic": "Estate planning",
+   "id": "222d579774a3f857"
+  },
+  {
+   "title": "The Knysna Aftermath - Drone footage captures the devastating fire damage",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPblVZcFllVEFUaFFoYUtkRE1SaDVBR3hFenNxREhweGVNd0FaLVNIT2dsWVhzV3l0Rk1Td2R3OERyenhwQks4ZDE0WXdDN1dMRE5ha1k5bnJlaFZXc1NCRmwxWE1qT1BTM3VvMkhhQ0hoYkl3SDRDczlmQjhmd0gxa1FZN0lQOUZXcF8zb2FTLU5Id19admg0a1RjMjR6SnZGdTZqTHZjZXF6VkthMVZuVmtLQ3FGOGxNQlR4VnlJSEZxVUF5Z29RQXZYTTU1SnpsUXA0UjY2RGZqNnkzUVQxb21PWjBiYjFoQnZ6bzln?oc=5",
+   "source": "Algoa FM",
+   "source_url": "https://www.algoafm.co.za",
+   "published": "2027-01-01T02:31:17+00:00",
+   "topic": "Fire risk",
+   "id": "906beff884e66fda"
+  },
+  {
+   "title": "Fire guts several shops at Randburg Square",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSE81OGhIaUFIV0hFVWZPLUhQcUNjYV9PNTJ0V09xdWpLT1daMXJCQ05uWXhLdk5fb25BeFRUNzZkOTBZU2g2ZzhWWGFub05FSFNQdE1JVGNnbmtMYW9qek12dkdEN3hnNnRZNXVqZmpjVTB4LUhsOUkyNkcxTTBoU2FyWQ?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-28T15:19:06+00:00",
+   "topic": "Fire risk",
+   "id": "6e9d41c189b83f40"
+  },
+  {
+   "title": "Organisers of Hartenbos fireworks to explore drone effects in future",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVdWWkREbTVvTExqMEwybTViWTdzWWFCX0pUY2QwNXdSUG9NT3FJbEwydGJKcUtxQ0NRYnQ5MWRGcUZlZVRmNjNlWktCTDd2Zl9aZ05HZWtQN25yakZLVGxjQ1J5ZlF3MlUyZ01KUlNTN0RZMzQwcWJKRjlMX1l0ZllSWDBrVUg2enhnZzNKTHhZSFliNTZoN0VmYl9qWE5PYlVUT2hB?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2027-01-01T13:47:00+00:00",
+   "topic": "Fire risk",
+   "id": "7a4ccbff065dc39a"
+  },
+  {
+   "title": "Several arrests, multiple firearms seized as new year kicks-off in CP",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0pMbUlVcjMtcHhQeUMyUm1zYXBmNmdyc0dFZlRoY1JaYXFtVzcxUzRqaDVxOHd5VkdSWlU0MjNmQkxEekoyNTZRRTdaUmRkb3k4TFZmVjRtX1dYVGJpMV9fUXpSVmV5MGZMOHUwUkw1SHRJTXpCMDVfLW5BTHo5cWNtVGJrbllwNmNJZzF3al9JeUkzRDRXTnhmcmprVzBBODBGYUxB?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2027-01-01T13:28:09+00:00",
+   "topic": "Fire risk",
+   "id": "b02a52fcdf6bcbf9"
+  },
+  {
+   "title": "Lodirile Secondary School administration block destroyed in fire ahead of 2027 reopening",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkZhSjRNejVVdGtrbXhFd1VWUURhUHRlSENCQkN2LV9nTlpLdDBfczlYbXlkdWxNbXRiOXRRQzJ1bi1rTjdwVTFsVmtneS1ZX0VwblBVdU9qeTZWZUVIQWFzSGFTTjItUjFUWUplWTNWYWs0T2tPZTA3S01zOFBYRkRtUnJ1dVlPanB3cHRydVVQd1dUeTZQV0xxN2V4UGhxQVFVeXZicTFUbEh5Rk1VWmNHeUtqMXpWVG9mbE9tTGUzMUh1a1F0X25jcjRLdWFKM1E?oc=5",
+   "source": "IOL",
+   "source_url": "https://iol.co.za",
+   "published": "2027-01-01T12:32:00+00:00",
+   "topic": "Fire risk",
+   "id": "ed56c4abda18e7ef"
+  },
+  {
+   "title": "Western Cape park authorities on high fire alert",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdkM4OFZ2TkdoWWUxTWZIdFI1b1h1SWhnQkdHcFlMT1dsU0EtT1RRYUwySFQtZFBlRmhUdTlRWGpmb1F2bGF2eWZpREw4RzlJWGhKSWRrOFNfTFhEZElYRFc3X2JiRDVBSjgtUUVoQTRXZVJEVi1ubERXb2xrdThYQ1NiZ3N4S3pwWWpz?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-29T15:47:58+00:00",
+   "topic": "Fire risk",
+   "id": "0160bf402e444a44"
+  },
+  {
+   "title": "Fire guts Gauteng school as 2027 academic year reopening draws near",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbnVveWpxeTdGbDFuTU9xbXZ4eXFRSzM0bnd6Zmt5eVRidGlEdVNjOEk5ZGNhMndfaTlCb3JLcS11YmdPTmxNYWxGYWFhQmZqZjlsVGQyRVhoMHRaSUFpcDMwU0tqYWVqaEx6bGtDWloyS2NpcGlXRWt3MWJPU21hSVBha1ZMeXR3SXNPNzVOX2dDMTFLMy16eWhRTGljSEhIVEdXY2VfdUdYRW16dzB6S0tHQkRFMHk0T1JuUHRHVQ?oc=5",
+   "source": "The Citizen",
+   "source_url": "https://www.citizen.co.za",
+   "published": "2027-01-02T07:59:24+00:00",
+   "topic": "Fire risk",
+   "id": "ebdb4a50ef130ce0"
+  },
+  {
+   "title": "Sbahle Mpisane’s alleged boyfriend granted R2k bail on firearm charge",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc3FlYlM3ZGN6M3VWLW5xVElBMEd1M1dabVBVeDV4MG1ldGE5NmxPOF8tX1dlaTJMSWJZRDUxaWRzTnNMOG5HdUlWUUJNYlFZZXZ3ZW5NdTFaZUhnU1I0TnFIRU14Uy1kRlZLSk5ONGlsQUZzTkhoZHRVdUVlNmtaYUJSN3ZkNDlzYkE1ZFE0UkJBVm1GSlp4OUNWNjJxeGlCUmFVZ3Bn?oc=5",
+   "source": "SABC News",
+   "source_url": "https://www.sabcnews.com",
+   "published": "2026-12-26T11:29:57+00:00",
+   "topic": "Fire risk",
+   "id": "a694c30e576c5623"
+  },
+  {
+   "title": "Who pays for the KwaZulu-Natal floods? The R6.4bn insurance battle",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRG9HNG9ma3BVOHo1eGtlZTJfemhlVmJoNm1FWGZzTG9GMWRZdUs2SmtjYkZEX1RfcVQyUEJtS0EtejNSczhmZ2RldjNlbXRmNnAtTzhVVkVYaGJZY0dxY04yeFhTVVgxazZ3dURfR2Q3c0lKeFZ2VmNXS3UzUWVZNFNrcGRPLWVuN18tcENvUzVuN0ZJZ2N4NUpsZi0yZTNsM25MV1MxcWR3dW80b1RZYg?oc=5",
+   "source": "thenational.co.za",
+   "source_url": "https://thenational.co.za",
+   "published": "2026-09-02T07:00:00+00:00",
+   "topic": "Climate and flood risk",
+   "id": "16a7a6cc916402d3"
+  },
+  {
+   "title": "Climate Risk Framework RFQ – Land Bank | RFQ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Db2ZZWjVHc29sQVNsWU9BazBlWVBjMzBRcTliQV85bGdKcTc1ZmdHNVFzc1RGRm9MbUlXWFFMMTd0VnNsQlQ4ajZtS284M0IteHZnNWVBTHVpZ1UwZzZsWGhhNUZSSWIzQlJ2NHhIU1NCNXM3?oc=5",
+   "source": "EasyTenders",
+   "source_url": "https://easytenders.co.za",
+   "published": "2026-10-05T07:00:00+00:00",
+   "topic": "Climate and flood risk",
+   "id": "c9bf354f1fad3021"
+  },
+  {
+   "title": "Actuarial Cyber Risk Quantification",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iQnFQUjR2TmpGcmdtUnhUbGFwZ3VfbVlSYU5HN2JUMm1RanNaMXltMG83clBldUZIUnlHY2hPUS1DMWRxZkJvZGp0STVvMzVJRTVrVXN3?oc=5",
+   "source": "usta.co.za",
+   "source_url": "https://www.usta.co.za",
+   "published": "2027-01-02T03:27:44+00:00",
+   "topic": "Cyber insurance",
+   "id": "c0af78e04f18a0ac"
   }
  ]
 }
